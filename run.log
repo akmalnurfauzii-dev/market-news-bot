@@ -89050,3 +89050,333 @@ Kekerasan massa menggeruduk perumahan di Desa Saptorenggo, Malang, pada 28 Novem
 2026-11-29 04:33:54,333 [ERROR] ❌ Laporan hari ini gagal divalidasi (Hanya 2 URL whitelist ditemukan, minimal 3). Tidak dikirim/disimpan untuk menjaga kualitas history.
 2026-11-29 04:33:54,333 [INFO] Mengirim laporan ke Telegram...
 2026-11-29 04:33:55,386 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
+2026-11-29 19:40:51,787 [INFO] history.json dibersihkan dari entri rusak (5 entri tersisa).
+2026-11-29 19:40:51,788 [INFO] =======================================================
+2026-11-29 19:40:51,788 [INFO] MEMULAI ANALISA PASAR & BERITA GLOBAL OTOMATIS...
+2026-11-29 19:40:51,788 [INFO] =======================================================
+2026-11-29 19:40:51,788 [INFO] Menyiapkan AI dengan fallback chain multi‑model (stabil → murah, free tier saja)...
+2026-11-29 19:40:52,185 [INFO] Provider siap: Gemini dengan 4 model
+2026-11-29 19:40:52,194 [INFO] Provider siap: NVIDIA NIM dengan 2 model
+2026-11-29 19:40:52,198 [INFO] Provider siap: Z.AI dengan 1 model
+2026-11-29 19:40:52,202 [INFO] Provider siap: OpenRouter (auto-router gratis) dengan 1 model
+2026-11-29 19:40:52,206 [INFO] Provider siap: Groq (opsional) dengan 1 model
+2026-11-29 19:40:52,217 [INFO] Menjalankan agent (percobaan 1/2)...
+2026-11-29 19:40:52,234 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-11-29 19:41:37,372 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Request timed out.
+2026-11-29 19:41:37,372 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-11-29 19:41:41,180 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:41:41,184 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-11-29 19:41:41,217 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:41:41,217 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:41:41,404 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=geopolitics%20global%20economy%20market%20crypto%20stocks%20November%202026%20CNBC%20BBC%20Al%20Jazeera 200
+2026-11-29 19:41:41,512 [INFO] response: https://grokipedia.com/api/typeahead?query=geopolitics+global+economy+market+crypto+stocks+November+2026+CNBC+BBC+Al+Jazeera&limit=1 200
+2026-11-29 19:41:41,680 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:41,956 [INFO] response: https://search.yahoo.com/search;_ylt=RUpBTdTVpuQ1LbOln6tRS22q;_ylu=u5oCY0eFaYaL4wVCCC9t819BIXIRbgcphF1e7kRmWgj2vHo?p=geopolitics+global+economy+market+crypto+stocks+November+2026+CNBC+BBC+Al+Jazeera&btf=d 200
+2026-11-29 19:41:42,605 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:42,663 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:41:42,859 [INFO] response: https://search.brave.com/search?q=geopolitics+global+economy+market+crypto+stocks+November+2026+CNBC+BBC+Al+Jazeera&source=web&tf=pd 429
+2026-11-29 19:41:43,312 [INFO] response: https://www.mojeek.com/search?q=geopolitics+global+economy+market+crypto+stocks+November+2026+CNBC+BBC+Al+Jazeera 403
+2026-11-29 19:41:43,314 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-11-29 19:41:44,446 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:41:44,447 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-11-29 19:41:44,449 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:41:44,449 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:41:44,583 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20markets%20economy%20crypto%20stocks%20November%202026 200
+2026-11-29 19:41:44,675 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&limit=1 200
+2026-11-29 19:41:44,750 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:45,223 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026 403
+2026-11-29 19:41:45,353 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&source=web&tf=pd 429
+2026-11-29 19:41:45,571 [INFO] response: https://search.yahoo.com/search;_ylt=3KSwnQKcCTFcBqpdKw50ZqUv;_ylu=PEz9rN9bfi9fm6JM7eMEsdZnZEp9TmleWz_sIR00KxkTpS4?p=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&btf=d 200
+2026-11-29 19:41:46,098 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:46,154 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:41:46,155 [WARNING] Percobaan 1 gagal: No results found.
+2026-11-29 19:41:46,339 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20markets%20economy%20crypto%20stocks%20November%202026 200
+2026-11-29 19:41:46,350 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&limit=1 200
+2026-11-29 19:41:46,795 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026 403
+2026-11-29 19:41:46,907 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&source=web&tf=pd 429
+2026-11-29 19:41:47,161 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:47,243 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:41:47,439 [INFO] response: https://search.yahoo.com/search;_ylt=qDfFpZkwMOsIOMpiUGARZIv1;_ylu=qEoS5BD10HGD0EpIRp50_K9SX5jQonbRUB-85fz8ROiZl3M?p=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&btf=d 200
+2026-11-29 19:41:47,496 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:47,496 [WARNING] Percobaan 2 gagal: No results found.
+2026-11-29 19:41:47,550 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20markets%20economy%20crypto%20stocks%20November%202026 200
+2026-11-29 19:41:47,761 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&limit=1 200
+2026-11-29 19:41:48,163 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026 403
+2026-11-29 19:41:48,286 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&source=web&tf=pw 429
+2026-11-29 19:41:48,533 [INFO] response: https://search.yahoo.com/search;_ylt=POgpVCumhPJlW9ZQjncr7a8g;_ylu=Mcd_KvNV-XeUAiRp0pO6OfDXdC1ACofEv-zExN7E_O9BIrU?p=site%3Acnbc.com+global+markets+economy+crypto+stocks+November+2026&btf=w 200
+2026-11-29 19:41:49,054 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:49,219 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:49,305 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:41:49,306 [WARNING] Percobaan 3 gagal: No results found.
+2026-11-29 19:41:49,307 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-11-29 19:41:50,599 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:41:50,600 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-11-29 19:41:50,601 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:41:50,602 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:41:50,750 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20stock%20market%20economy%20bitcoin%20news%20November%202026 200
+2026-11-29 19:41:50,778 [INFO] response: https://grokipedia.com/api/typeahead?query=global+stock+market+economy+bitcoin+news+November+2026&limit=1 200
+2026-11-29 19:41:51,161 [INFO] response: https://www.mojeek.com/search?q=global+stock+market+economy+bitcoin+news+November+2026 403
+2026-11-29 19:41:51,355 [INFO] response: https://search.yahoo.com/search;_ylt=_VkEPDIeDhVOFmhh3LNpKsby;_ylu=LHGlo1Ab4Ix596HYNEDB0h5_Th_YExsphQ6Ez8Nbg1NKy3g?p=global+stock+market+economy+bitcoin+news+November+2026&btf=d 200
+2026-11-29 19:41:51,844 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-11-29 19:41:52,862 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:41:52,863 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-11-29 19:41:52,864 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:41:52,865 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:41:52,991 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com%20economy%20market 200
+2026-11-29 19:41:52,991 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com+economy+market&limit=1 200
+2026-11-29 19:41:53,223 [INFO] response: https://search.yahoo.com/search;_ylt=zkirJVjkxY5bvEjS9JFa40oq;_ylu=4xw23zBtjshgDBc6XqiIuxG1ijk34cgC6maYhCom1uGzdo8?p=site%3Abbc.com+economy+market&btf=d 200
+2026-11-29 19:41:53,699 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com+economy+market&source=web&tf=pd 429
+2026-11-29 19:41:54,131 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com+economy+market 403
+2026-11-29 19:41:54,220 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:54,389 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:54,448 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:41:54,449 [WARNING] Percobaan 1 gagal: No results found.
+2026-11-29 19:41:54,499 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com%20economy%20market 200
+2026-11-29 19:41:54,560 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com+economy+market&limit=1 200
+2026-11-29 19:41:54,774 [INFO] response: https://search.yahoo.com/search;_ylt=pTxsVbo9czg3-0V8XaUKblX7;_ylu=Y91-mCeAA4DZwfYBiK-sh2LpCtqVZqM0N8ycRm7jTsdm0So?p=site%3Abbc.com+economy+market&btf=d 200
+2026-11-29 19:41:55,171 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:55,317 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:41:55,741 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com+economy+market 403
+2026-11-29 19:41:55,794 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:55,913 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com+economy+market&source=web&tf=pd 429
+2026-11-29 19:41:55,927 [WARNING] Percobaan 2 gagal: No results found.
+2026-11-29 19:41:56,047 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com+economy+market&limit=1 200
+2026-11-29 19:41:56,058 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com%20economy%20market 200
+2026-11-29 19:41:56,450 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com+economy+market 403
+2026-11-29 19:41:56,664 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:56,725 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:41:56,933 [INFO] response: https://search.yahoo.com/search;_ylt=id8HQ0rqSoaZRvRikR9pv-RZ;_ylu=aOHw5w1vm6YD3zWicRQCKfo1WSLHIbuyIdLiprcA6nR7_Xs?p=site%3Abbc.com+economy+market&btf=w 200
+2026-11-29 19:41:57,500 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:57,618 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com+economy+market&source=web&tf=pw 429
+2026-11-29 19:41:57,636 [WARNING] Percobaan 3 gagal: No results found.
+2026-11-29 19:41:57,637 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-11-29 19:41:59,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:41:59,104 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-11-29 19:41:59,105 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:41:59,105 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:41:59,159 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=world%20economy%20market%20stocks 429
+2026-11-29 19:41:59,241 [INFO] response: https://grokipedia.com/api/typeahead?query=world+economy+market+stocks&limit=1 200
+2026-11-29 19:41:59,292 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:41:59,688 [INFO] response: https://www.mojeek.com/search?q=world+economy+market+stocks 403
+2026-11-29 19:41:59,831 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:41:59,913 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:42:00,037 [INFO] response: https://search.brave.com/search?q=world+economy+market+stocks&source=web&tf=pd 429
+2026-11-29 19:42:00,375 [INFO] response: https://search.yahoo.com/search;_ylt=71uibz2zyiaW7NmecZ7SNsJx;_ylu=0ITdvaaIJ0RQOhHdmVmuPm_gGsd23zxDvKcJrYNDwrcyPoo?p=world+economy+market+stocks&btf=d 200
+2026-11-29 19:42:00,873 [WARNING] Percobaan 1 gagal: No results found.
+2026-11-29 19:42:00,926 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=world%20economy%20market%20stocks 429
+2026-11-29 19:42:00,979 [INFO] response: https://grokipedia.com/api/typeahead?query=world+economy+market+stocks&limit=1 200
+2026-11-29 19:42:01,138 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:42:01,203 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:42:01,605 [INFO] response: https://www.mojeek.com/search?q=world+economy+market+stocks 403
+2026-11-29 19:42:01,729 [INFO] response: https://search.brave.com/search?q=world+economy+market+stocks&source=web&tf=pd 429
+2026-11-29 19:42:01,971 [INFO] response: https://search.yahoo.com/search;_ylt=RrbcJ4-71VyG-FQ98J3pizZ8;_ylu=hp6h2kHh07esqeN7DTkx2jWyxvGw9GWPjCuc2nJywP_8s_I?p=world+economy+market+stocks&btf=d 200
+2026-11-29 19:42:02,457 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:42:02,458 [WARNING] Percobaan 2 gagal: No results found.
+2026-11-29 19:42:02,507 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=world%20economy%20market%20stocks 429
+2026-11-29 19:42:02,564 [INFO] response: https://grokipedia.com/api/typeahead?query=world+economy+market+stocks&limit=1 200
+2026-11-29 19:42:02,679 [INFO] response: https://search.brave.com/search?q=world+economy+market+stocks&source=web&tf=pw 429
+2026-11-29 19:42:03,099 [INFO] response: https://www.mojeek.com/search?q=world+economy+market+stocks 403
+2026-11-29 19:42:03,197 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:42:03,395 [INFO] response: https://search.yahoo.com/search;_ylt=bYsKNpJN1hib078vpJmxoETQ;_ylu=7yIAQefs2LcMqHMHP77nqIzJKzgyItL_wGaoeNIMW1LQXJM?p=world+economy+market+stocks&btf=w 200
+2026-11-29 19:42:04,008 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:42:04,071 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:42:04,072 [WARNING] Percobaan 3 gagal: No results found.
+2026-11-29 19:42:04,073 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-11-29 19:42:05,147 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:42:05,148 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-11-29 19:42:05,150 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:42:05,150 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:42:05,199 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=pasar%20saham%20global%20crypto%20bitcoin%20geopolitik 429
+2026-11-29 19:42:05,336 [INFO] response: https://grokipedia.com/api/typeahead?query=pasar+saham+global+crypto+bitcoin+geopolitik&limit=1 200
+2026-11-29 19:42:05,545 [INFO] response: https://search.yahoo.com/search;_ylt=KlGuaFvm3cIm5oON62I07A0l;_ylu=mtb8JAvRqHq4DQXcn0paVWnwRXp6OL1-OH67eLcmR8Q09AI?p=pasar+saham+global+crypto+bitcoin+geopolitik&btf=d 200
+2026-11-29 19:42:06,567 [INFO] response: https://www.mojeek.com/search?q=pasar+saham+global+crypto+bitcoin+geopolitik 403
+2026-11-29 19:42:06,602 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:42:06,747 [INFO] response: https://search.brave.com/search?q=pasar+saham+global+crypto+bitcoin+geopolitik&source=web&tf=pd 429
+2026-11-29 19:42:06,900 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:42:06,953 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:42:06,954 [WARNING] Percobaan 1 gagal: No results found.
+2026-11-29 19:42:07,121 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=pasar%20saham%20global%20crypto%20bitcoin%20geopolitik 200
+2026-11-29 19:42:07,124 [INFO] response: https://grokipedia.com/api/typeahead?query=pasar+saham+global+crypto+bitcoin+geopolitik&limit=1 200
+2026-11-29 19:42:07,234 [INFO] response: https://search.brave.com/search?q=pasar+saham+global+crypto+bitcoin+geopolitik&source=web&tf=pd 429
+2026-11-29 19:42:07,278 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:42:07,440 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:42:07,505 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:42:08,128 [INFO] response: https://www.mojeek.com/search?q=pasar+saham+global+crypto+bitcoin+geopolitik 403
+2026-11-29 19:42:08,360 [INFO] response: https://search.yahoo.com/search;_ylt=eqYCrn3T3eSDIvsS-17rqL6K;_ylu=S6blqp8fj2a3BVkdDGkc8SO5C8UNp-5SJX_8Zfj5YQWGmpA?p=pasar+saham+global+crypto+bitcoin+geopolitik&btf=d 200
+2026-11-29 19:42:08,795 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-11-29 19:42:53,810 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Request timed out.
+2026-11-29 19:42:53,811 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:43:18,725 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:43:18,726 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:43:19,413 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:43:23,130 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:43:23,131 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:43:23,134 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:23,134 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:23,255 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+results+November+2026&limit=1 200
+2026-11-29 19:43:23,272 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20results%20November%202026 200
+2026-11-29 19:43:23,760 [INFO] response: https://search.yahoo.com/search;_ylt=EdCR3BtMTk20YH7WcHa2Q4Au;_ylu=8Ps-v6WGEHymwF1EeRnIYXt-8oKRMGADsTyKuZQcr9ca28Y?p=sports+results+November+2026&btf=d 200
+2026-11-29 19:43:24,277 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:24,277 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:24,327 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=technology%20news%20artificial%20intelligence%20November%202026 429
+2026-11-29 19:43:24,490 [INFO] response: https://grokipedia.com/api/typeahead?query=technology+news+artificial+intelligence+November+2026&limit=1 200
+2026-11-29 19:43:24,738 [INFO] response: https://search.yahoo.com/search;_ylt=oXyGDivq01mlinPTjBI7qAJm;_ylu=Xyg0sU1fOlMrQscCJWt--FBJMpcE7V4tyFA-ali3kLri-eE?p=technology+news+artificial+intelligence+November+2026&btf=d 200
+2026-11-29 19:43:25,660 [INFO] response: https://www.mojeek.com/search?q=technology+news+artificial+intelligence+November+2026 403
+2026-11-29 19:43:25,843 [INFO] response: https://search.brave.com/search?q=technology+news+artificial+intelligence+November+2026&source=web&tf=pd 429
+2026-11-29 19:43:25,957 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:26,110 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:26,170 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:43:26,171 [WARNING] Percobaan 1 gagal: No results found.
+2026-11-29 19:43:26,321 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=technology%20news%20artificial%20intelligence%20November%202026 200
+2026-11-29 19:43:26,344 [INFO] response: https://grokipedia.com/api/typeahead?query=technology+news+artificial+intelligence+November+2026&limit=1 200
+2026-11-29 19:43:26,460 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:26,514 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:43:26,639 [INFO] response: https://search.brave.com/search?q=technology+news+artificial+intelligence+November+2026&source=web&tf=pd 429
+2026-11-29 19:43:26,701 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:26,931 [INFO] response: https://search.yahoo.com/search;_ylt=oM9SEmPonBtzrtF-mDyc2bay;_ylu=xyUbwOYN98MVIY4aqWgAAWTibD2G-slq9Du4B4ua9o1hMLU?p=technology+news+artificial+intelligence+November+2026&btf=d 200
+2026-11-29 19:43:27,460 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:27,460 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:27,514 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20timnas%20indonesia%20sepak%20bola%20terbaru 429
+2026-11-29 19:43:27,606 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+timnas+indonesia+sepak+bola+terbaru&limit=1 200
+2026-11-29 19:43:27,726 [INFO] response: https://search.brave.com/search?q=berita+timnas+indonesia+sepak+bola+terbaru&source=web&tf=pd 429
+2026-11-29 19:43:27,773 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:28,187 [INFO] response: https://www.mojeek.com/search?q=berita+timnas+indonesia+sepak+bola+terbaru 403
+2026-11-29 19:43:28,448 [INFO] response: https://search.yahoo.com/search;_ylt=Xf9VzBSdZBwCXwR3N60ykzwD;_ylu=V6CShipQtgN1y4MTmazeCbp-2pmhQKedm-xGBNWZn32YGT4?p=berita+timnas+indonesia+sepak+bola+terbaru&btf=d 200
+2026-11-29 19:43:28,948 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:28,948 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:29,069 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+trending+viral+indonesia+hari+ini&limit=1 200
+2026-11-29 19:43:29,090 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20trending%20viral%20indonesia%20hari%20ini 200
+2026-11-29 19:43:29,201 [INFO] response: https://search.brave.com/search?q=berita+trending+viral+indonesia+hari+ini&source=web&tf=pd 429
+2026-11-29 19:43:29,437 [INFO] response: https://search.yahoo.com/search;_ylt=OXtfoCyIQRdwSDlfbL_NH_rp;_ylu=16eynvL1k8aF5EfeEJrI4W3qr89Tid6KvvYRLpiuo_VCg0k?p=berita+trending+viral+indonesia+hari+ini&btf=d 200
+2026-11-29 19:43:29,979 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:30,147 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:30,231 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:43:30,686 [INFO] response: https://www.mojeek.com/search?q=berita+trending+viral+indonesia+hari+ini 403
+2026-11-29 19:43:30,686 [WARNING] Percobaan 1 gagal: No results found.
+2026-11-29 19:43:30,737 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20trending%20viral%20indonesia%20hari%20ini 429
+2026-11-29 19:43:30,799 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+trending+viral+indonesia+hari+ini&limit=1 200
+2026-11-29 19:43:31,041 [INFO] response: https://search.yahoo.com/search;_ylt=c8IP16kWB9eN-oBId_CqLuHm;_ylu=aiu-fWdkfA7cyDfNP3TzecAt3Tz06lWtlR7E0Mbp-67RkAk?p=berita+trending+viral+indonesia+hari+ini&btf=d 200
+2026-11-29 19:43:31,081 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:31,470 [INFO] response: https://www.mojeek.com/search?q=berita+trending+viral+indonesia+hari+ini 403
+2026-11-29 19:43:31,631 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:31,694 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:43:31,727 [INFO] response: https://search.brave.com/search?q=berita+trending+viral+indonesia+hari+ini&source=web&tf=pd 405
+2026-11-29 19:43:31,727 [WARNING] Percobaan 2 gagal: No results found.
+2026-11-29 19:43:31,781 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20trending%20viral%20indonesia%20hari%20ini 200
+2026-11-29 19:43:31,846 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+trending+viral+indonesia+hari+ini&limit=1 200
+2026-11-29 19:43:31,973 [INFO] response: https://search.brave.com/search?q=berita+trending+viral+indonesia+hari+ini&source=web&tf=pw 429
+2026-11-29 19:43:32,122 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:32,170 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:43:32,580 [INFO] response: https://www.mojeek.com/search?q=berita+trending+viral+indonesia+hari+ini 403
+2026-11-29 19:43:32,612 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:32,846 [INFO] response: https://search.yahoo.com/search;_ylt=VmKDw88IMUX431RtxOpcRH4o;_ylu=xYz_r2fuXEHbozaDuat_zEl-v1zKPTODl63YZPF19YWYPXs?p=berita+trending+viral+indonesia+hari+ini&btf=w 200
+2026-11-29 19:43:33,421 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:43:36,577 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:43:36,578 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:43:36,580 [INFO] Validasi: 0x fetch_webpage sukses (minimum 3).
+2026-11-29 19:43:36,580 [INFO] URL yang berhasil di-fetch: set()
+2026-11-29 19:43:36,580 [WARNING] Laporan tidak valid: Terlalu pendek (67 karakter, minimal 500)
+2026-11-29 19:43:36,581 [WARNING] Mengulang percobaan karena output tidak valid...
+2026-11-29 19:43:36,581 [INFO] Menjalankan agent (percobaan 2/2)...
+2026-11-29 19:43:36,592 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:43:41,859 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:43:41,860 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:43:41,861 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:43:46,895 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:43:46,896 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:43:46,897 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:43:53,242 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:43:53,243 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:43:53,246 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:53,246 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:53,300 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20geopolitical%20economy%20news%20November%2028%2029%202026 429
+2026-11-29 19:43:53,442 [INFO] response: https://grokipedia.com/api/typeahead?query=global+geopolitical+economy+news+November+28+29+2026&limit=1 200
+2026-11-29 19:43:53,620 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:53,679 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:43:53,993 [INFO] response: https://search.yahoo.com/search;_ylt=dRRE6naDotrPJOQWrBK29Ojf;_ylu=kXMUBeuYflU6SjevaRXayafgp8HTmi3ogFRHAy2G8g9Nyd0?p=global+geopolitical+economy+news+November+28+29+2026&btf=d 200
+2026-11-29 19:43:54,474 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:54,474 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:54,524 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20results%20November%2028%2029%202026 429
+2026-11-29 19:43:54,621 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+results+November+28+29+2026&limit=1 200
+2026-11-29 19:43:54,678 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:55,116 [INFO] response: https://www.mojeek.com/search?q=sports+news+results+November+28+29+2026 403
+2026-11-29 19:43:55,242 [INFO] response: https://search.brave.com/search?q=sports+news+results+November+28+29+2026&source=web&tf=pd 429
+2026-11-29 19:43:55,504 [INFO] response: https://search.yahoo.com/search;_ylt=hgpya8a6yrF_DW7pGgIkXMUH;_ylu=uXMoRO11np7HOts5HmnvvT3n2A3p7W8JCkEpMP5yeHFlUC4?p=sports+news+results+November+28+29+2026&btf=d 200
+2026-11-29 19:43:56,108 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:56,108 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:56,251 [INFO] response: https://grokipedia.com/api/typeahead?query=technology+AI+news+November+28+29+2026&limit=1 200
+2026-11-29 19:43:56,267 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=technology%20AI%20news%20November%2028%2029%202026 200
+2026-11-29 19:43:56,371 [INFO] response: https://search.brave.com/search?q=technology+AI+news+November+28+29+2026&source=web&tf=pd 429
+2026-11-29 19:43:56,440 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:56,609 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:56,688 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:43:56,928 [INFO] response: https://search.yahoo.com/search;_ylt=S3y7ddFFnuJf-iMLxf8nX3nG;_ylu=oHq6G9pwtXx_RswnqnZU63fEff7V2x5WYEpha-0xr5uHIyg?p=technology+AI+news+November+28+29+2026&btf=d 200
+2026-11-29 19:43:57,460 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:57,460 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:57,641 [INFO] response: https://grokipedia.com/api/typeahead?query=IHSG+hari+ini+kurs+rupiah+ekonomi+berita+terbaru+29+November+2026&limit=1 200
+2026-11-29 19:43:57,732 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=IHSG%20hari%20ini%20kurs%20rupiah%20ekonomi%20berita%20terbaru%2029%20November%202026 200
+2026-11-29 19:43:57,821 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:58,032 [INFO] response: https://search.yahoo.com/search;_ylt=tDLbLAp_lQV7JoxHCCj159gC;_ylu=617EZTSrIHRPB8FzNy6dbRagu3PVoDK0JTZikjV7Qf3P9EI?p=IHSG+hari+ini+kurs+rupiah+ekonomi+berita+terbaru+29+November+2026&btf=d 200
+2026-11-29 19:43:58,488 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:43:58,488 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:43:58,630 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20Indonesia%20trending%2028%2029%20November%202026 200
+2026-11-29 19:43:58,662 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+Indonesia+trending+28+29+November+2026&limit=1 200
+2026-11-29 19:43:58,779 [INFO] response: https://search.brave.com/search?q=berita+viral+Indonesia+trending+28+29+November+2026&source=web&tf=pd 429
+2026-11-29 19:43:58,950 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:43:59,216 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=0d63e3c5c21f41711d997f6f165d227f&bds_t=1795981439Tcf110dd73cfb9a0923d56171a174ee96c05f82c9b2e3d22bbcf1d466c1a0f144&bds_s=8195c7f8a09240a98e5f43a6d746628c&qadf=moderate&sc=&abe=0&segment=organic&t=device&language=english&abd=0&lui=english&qsr=en_US&with_date=d&abp=1&query=berita+viral+Indonesia+trending+28+29+November+2026&cat=web&cmd=gen_page 200
+2026-11-29 19:43:59,250 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:43:59,660 [INFO] response: https://www.mojeek.com/search?q=berita+viral+Indonesia+trending+28+29+November+2026 403
+2026-11-29 19:43:59,900 [INFO] response: https://search.yahoo.com/search;_ylt=A_8OsROSLXhwsA7UdH4GkMbR;_ylu=xhPR_-ojAvWBV-DZAgUeEFm94BjLoplafo9FiRVLpu5ckV8?p=berita+viral+Indonesia+trending+28+29+November+2026&btf=d 200
+2026-11-29 19:44:00,474 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:44:09,996 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:44:09,997 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:44:10,000 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:44:10,000 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:44:10,079 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20economy%20geopolitical%20tensions%20November%202026 429
+2026-11-29 19:44:10,182 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&limit=1 200
+2026-11-29 19:44:10,348 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:44:10,405 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:44:10,438 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:44:10,543 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&source=web&tf=pd 429
+2026-11-29 19:44:10,760 [INFO] response: https://search.yahoo.com/search;_ylt=aEpRNFbQRp94zsbrrdKqBQ6Z;_ylu=4fEu5hRft5vY6MkaKKo6WXJc0CIfbXpFVj_HSH5fyGOgp0A?p=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&btf=d 200
+2026-11-29 19:44:11,476 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026 403
+2026-11-29 19:44:11,477 [WARNING] Percobaan 1 gagal: No results found.
+2026-11-29 19:44:11,621 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20economy%20geopolitical%20tensions%20November%202026 200
+2026-11-29 19:44:11,751 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&limit=1 200
+2026-11-29 19:44:11,886 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:44:11,938 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:44:12,346 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026 403
+2026-11-29 19:44:12,394 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:44:12,661 [INFO] response: https://search.yahoo.com/search;_ylt=3ynYrme8BJoz-VQR-OJZeYnv;_ylu=ZBFWy8Hp129PSJXNmyXgrjvdJ1ztJKGL6ZmspAILV4Yw_cA?p=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&btf=d 200
+2026-11-29 19:44:13,112 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&source=web&tf=pd 429
+2026-11-29 19:44:13,126 [WARNING] Percobaan 2 gagal: No results found.
+2026-11-29 19:44:13,175 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20economy%20geopolitical%20tensions%20November%202026 429
+2026-11-29 19:44:13,335 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&limit=1 200
+2026-11-29 19:44:13,544 [INFO] response: https://search.yahoo.com/search;_ylt=GR2c32CfAjH-i8K3kHlrjKMY;_ylu=W4Vc4aomaMeomDJxfaExNQ6GaGVYTd6hJMUVrHu7CUpwqoo?p=site%3Acnbc.com+global+economy+geopolitical+tensions+November+2026&btf=w 200
+2026-11-29 19:44:13,921 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-11-29 19:44:13,921 [WARNING] backend is not set. Using 'auto'
+2026-11-29 19:44:14,068 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20football%20results%20November%202026 200
+2026-11-29 19:44:14,107 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+football+results+November+2026&limit=1 200
+2026-11-29 19:44:14,154 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-11-29 19:44:14,545 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport+football+results+November+2026 403
+2026-11-29 19:44:14,737 [INFO] response: https://www.startpage.com/ 200
+2026-11-29 19:44:14,803 [INFO] response: https://www.startpage.com/sp/search 200
+2026-11-29 19:44:15,022 [INFO] response: https://search.yahoo.com/search;_ylt=gAdo_gI-2o_ZCqP6V20L91NB;_ylu=dDZgEHtm4EL6YUVsYZkFKIEtnaOTfJT9-6jdmMEAncwmYs8?p=site%3Abbc.com%2Fsport+football+results+November+2026&btf=d 200
+2026-11-29 19:44:16,614 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:44:21,032 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:44:21,033 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:44:21,053 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:44:23,047 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:44:23,049 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:44:23,050 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:44:27,199 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:44:27,200 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:44:27,201 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-11-29 19:44:30,213 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 19:44:30,214 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-11-29 19:44:30,220 [INFO] Validasi: 0x fetch_webpage sukses (minimum 3).
+2026-11-29 19:44:30,220 [INFO] URL yang berhasil di-fetch: {'https://www.suara.com/topic/berita-viral', 'https://www.kontan.co.id/tag/ihsg'}
+2026-11-29 19:44:30,220 [WARNING] Laporan tidak valid: Hanya 2 URL yang benar-benar di-fetch, minimal 3
+2026-11-29 19:44:30,220 [ERROR] ❌ Laporan hari ini gagal divalidasi (Hanya 2 URL yang benar-benar di-fetch, minimal 3). Tidak dikirim/disimpan untuk menjaga kualitas history.
+2026-11-29 19:44:30,220 [INFO] Mengirim laporan ke Telegram...
+2026-11-29 19:44:30,797 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
