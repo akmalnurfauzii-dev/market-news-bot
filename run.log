@@ -95266,3 +95266,330 @@ Topik ini memicu gelombang diskusi ringan, candaan, hingga kritik jenaka di berb
 2026-12-10 02:01:31,823 [ERROR] ❌ Laporan hari ini gagal divalidasi (Terlalu pendek (152 karakter, minimal 500)). Tidak dikirim/disimpan untuk menjaga kualitas history.
 2026-12-10 02:01:31,823 [INFO] Mengirim laporan ke Telegram...
 2026-12-10 02:01:32,417 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
+2026-12-11 04:57:54,538 [INFO] history.json dibersihkan dari entri rusak (5 entri tersisa).
+2026-12-11 04:57:54,538 [INFO] =======================================================
+2026-12-11 04:57:54,538 [INFO] MEMULAI ANALISA PASAR & BERITA GLOBAL OTOMATIS...
+2026-12-11 04:57:54,538 [INFO] =======================================================
+2026-12-11 04:57:54,538 [INFO] Menyiapkan AI dengan fallback chain multi‑model (stabil → murah, free tier saja)...
+2026-12-11 04:57:54,916 [INFO] Provider siap: Gemini dengan 4 model
+2026-12-11 04:57:54,924 [INFO] Provider siap: NVIDIA NIM dengan 2 model
+2026-12-11 04:57:54,928 [INFO] Provider siap: Z.AI dengan 1 model
+2026-12-11 04:57:54,932 [INFO] Provider siap: OpenRouter (auto-router gratis) dengan 1 model
+2026-12-11 04:57:54,935 [INFO] Provider siap: Groq (opsional) dengan 1 model
+2026-12-11 04:57:54,946 [INFO] Menjalankan agent (percobaan 1/2)...
+2026-12-11 04:57:54,962 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:57:58,335 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:57:58,339 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:57:58,370 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:57:58,370 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:57:58,592 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20stock%20market%20global%20economy%20geopolitics%20December%202026 200
+2026-12-11 04:57:58,756 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+stock+market+global+economy+geopolitics+December+2026&limit=1 200
+2026-12-11 04:57:58,936 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+stock+market+global+economy+geopolitics+December+2026&source=web&tf=pd 429
+2026-12-11 04:57:59,164 [INFO] response: https://www.startpage.com/ 200
+2026-12-11 04:57:59,250 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-11 04:57:59,716 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+stock+market+global+economy+geopolitics+December+2026 403
+2026-12-11 04:58:00,134 [INFO] response: https://search.yahoo.com/search;_ylt=EsopI0oHqZaSwfKWgsvF3bMX;_ylu=c4KGxMbOvDyeDqZF94nNWKhltGVH9k48-51B0AXB7wgk1HQ?p=site%3Acnbc.com+stock+market+global+economy+geopolitics+December+2026&btf=d 200
+2026-12-11 04:58:00,719 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-11 04:58:00,720 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-11 04:58:00,771 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20stock%20market%20global%20economy%20geopolitics%20December%202026 429
+2026-12-11 04:58:00,964 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+stock+market+global+economy+geopolitics+December+2026&limit=1 200
+2026-12-11 04:58:01,443 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+stock+market+global+economy+geopolitics+December+2026&source=web&tf=pd 200
+2026-12-11 04:58:01,457 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:03,092 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:03,093 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:03,094 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:58:03,095 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:58:03,241 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20economy%20stock%20market%20geopolitical%20tension%20December%2010%202026%20CNBC%20BBC 200
+2026-12-11 04:58:03,394 [INFO] response: https://grokipedia.com/api/typeahead?query=global+economy+stock+market+geopolitical+tension+December+10+2026+CNBC+BBC&limit=1 200
+2026-12-11 04:58:03,992 [INFO] response: https://search.brave.com/search?q=global+economy+stock+market+geopolitical+tension+December+10+2026+CNBC+BBC&source=web&tf=pd 200
+2026-12-11 04:58:04,007 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:05,125 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:05,126 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:05,127 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:58:05,128 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:58:05,287 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=stock%20market%20global%20economy%20geopolitics%20news 200
+2026-12-11 04:58:05,410 [INFO] response: https://grokipedia.com/api/typeahead?query=stock+market+global+economy+geopolitics+news&limit=1 200
+2026-12-11 04:58:05,598 [INFO] response: https://www.startpage.com/ 200
+2026-12-11 04:58:05,686 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-11 04:58:05,772 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-11 04:58:06,192 [INFO] response: https://www.mojeek.com/search?q=stock+market+global+economy+geopolitics+news 403
+2026-12-11 04:58:06,395 [INFO] response: https://search.yahoo.com/search;_ylt=dAs8j9_Y_D9KZ12OikbTZYNe;_ylu=-Ao6xVTVN6Vbn_g6thDUL2ea1kIXTz5fhzJTpw_sOu0CDwE?p=stock+market+global+economy+geopolitics+news&btf=d 200
+2026-12-11 04:58:07,472 [INFO] response: https://search.brave.com/search?q=stock+market+global+economy+geopolitics+news&source=web&tf=pd 200
+2026-12-11 04:58:07,490 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:09,203 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:09,204 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:09,206 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:58:09,206 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:58:09,349 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com%20economy%20geopolitics%20stock%20market 200
+2026-12-11 04:58:09,416 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com+economy+geopolitics+stock+market&limit=1 200
+2026-12-11 04:58:09,490 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-11 04:58:09,702 [INFO] response: https://search.yahoo.com/search;_ylt=Wf7HGmng5yvk-XMmCDrnTF_H;_ylu=6Mh8yBUD_j-FZAPbIih863HVavzOrc1W4c_4zmcnMIIyy5E?p=site%3Abbc.com+economy+geopolitics+stock+market&btf=d 200
+2026-12-11 04:58:10,167 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com+economy+geopolitics+stock+market&source=web&tf=pd 429
+2026-12-11 04:58:10,721 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com+economy+geopolitics+stock+market 403
+2026-12-11 04:58:10,926 [INFO] response: https://www.startpage.com/ 200
+2026-12-11 04:58:11,012 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-11 04:58:11,013 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-11 04:58:11,064 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com%20economy%20geopolitics%20stock%20market 429
+2026-12-11 04:58:11,203 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com+economy+geopolitics+stock+market&limit=1 200
+2026-12-11 04:58:11,663 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com+economy+geopolitics+stock+market 403
+2026-12-11 04:58:11,859 [INFO] response: https://www.startpage.com/ 200
+2026-12-11 04:58:11,937 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-11 04:58:12,182 [INFO] response: https://search.yahoo.com/search;_ylt=w9_1KO4h5PRbzw4frSHdDIRA;_ylu=-7lW1KO_d5L8JFnxKeihhymyw2MZN1WDK5unXk-Bhf3ST4o?p=site%3Abbc.com+economy+geopolitics+stock+market&btf=d 200
+2026-12-11 04:58:12,953 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com+economy+geopolitics+stock+market&source=web&tf=pd 200
+2026-12-11 04:58:12,961 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:14,087 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:14,088 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:14,090 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:58:14,090 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:58:14,219 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20stock%20market 200
+2026-12-11 04:58:14,343 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+stock+market&limit=1 200
+2026-12-11 04:58:14,598 [INFO] response: https://search.yahoo.com/search;_ylt=wLVPuvcptuim2Nhz5UH5wDsG;_ylu=L4ovolYPEPX6PBAmRDAkPQ0JE3Y3B0AS4jAli-MEsME_viA?p=site%3Acnbc.com+stock+market&btf=d 200
+2026-12-11 04:58:15,034 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:18,691 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:18,692 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:19,362 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:21,399 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:21,400 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:21,561 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:21,652 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 04:58:21,653 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Error code: 429
+2026-12-11 04:58:21,653 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 04:58:21,653 [INFO] Mencoba provider NVIDIA NIM dengan model nvidia/nemotron-3-super-120b-a12b...
+2026-12-11 04:58:21,887 [INFO] HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+2026-12-11 04:58:21,888 [WARNING] ⚠️ NVIDIA NIM / nvidia/nemotron-3-super-120b-a12b gagal: Error code: 410
+2026-12-11 04:58:21,888 [WARNING] Model nvidia/nemotron-3-super-120b-a12b ditandai mati (retired/404/410).
+2026-12-11 04:58:21,888 [INFO] Mencoba provider NVIDIA NIM dengan model meta/llama-4-maverick-17b-128e-instruct...
+2026-12-11 04:58:22,023 [INFO] HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+2026-12-11 04:58:22,024 [WARNING] ⚠️ NVIDIA NIM / meta/llama-4-maverick-17b-128e-instruct gagal: Error code: 410
+2026-12-11 04:58:22,024 [WARNING] Model meta/llama-4-maverick-17b-128e-instruct ditandai mati (retired/404/410).
+2026-12-11 04:58:22,024 [WARNING] Semua model di NVIDIA NIM sudah dicoba dan gagal.
+2026-12-11 04:58:22,024 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 04:58:26,186 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:26,187 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 04:58:26,191 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:26,278 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 04:58:26,279 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Error code: 429
+2026-12-11 04:58:26,279 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 04:58:26,279 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 04:58:26,279 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 04:58:32,797 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:32,798 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 04:58:32,802 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:38,078 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:38,079 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:38,081 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:44,202 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:44,204 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:58:44,206 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:44,331 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 04:58:44,332 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Error code: 429
+2026-12-11 04:58:44,332 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 04:58:44,332 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 04:58:44,332 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 04:58:46,997 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:46,997 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 04:58:47,001 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:58:47,117 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 04:58:47,118 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Error code: 429
+2026-12-11 04:58:47,118 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 04:58:47,118 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 04:58:47,118 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 04:58:49,332 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:58:49,333 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 04:58:49,337 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:00,013 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:00,014 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:00,015 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:02,857 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:02,858 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:02,860 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:59:02,860 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:59:02,910 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Aespn.com%20soccer%20football%20transfer%20news%20match%20results 429
+2026-12-11 04:59:03,116 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Aespn.com+soccer+football+transfer+news+match+results&limit=1 200
+2026-12-11 04:59:03,690 [INFO] response: https://search.brave.com/search?q=site%3Aespn.com+soccer+football+transfer+news+match+results&source=web&tf=pd 200
+2026-12-11 04:59:03,699 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:07,440 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:07,441 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:07,444 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:59:07,444 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:59:07,605 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com%20football%20champions%20league%20premier%20league%20results 200
+2026-12-11 04:59:07,650 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com+football+champions+league+premier+league+results&limit=1 200
+2026-12-11 04:59:08,081 [INFO] response: https://search.yahoo.com/search;_ylt=djHHc7492gOsXGnLoYxK2UBI;_ylu=ESzrgYwI4aNAXUe2gk4sHT4dup7jrj4GXl2FZcbXjpwiSCE?p=site%3Abbc.com+football+champions+league+premier+league+results&btf=d 200
+2026-12-11 04:59:08,892 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com+football+champions+league+premier+league+results 403
+2026-12-11 04:59:09,400 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com+football+champions+league+premier+league+results&source=web&tf=pd 200
+2026-12-11 04:59:09,408 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:10,492 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:10,493 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:10,495 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:59:10,495 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:59:10,636 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Premier%20League%20match%20results%20December%202026 200
+2026-12-11 04:59:10,703 [INFO] response: https://grokipedia.com/api/typeahead?query=Premier+League+match+results+December+2026&limit=1 200
+2026-12-11 04:59:10,954 [INFO] response: https://search.yahoo.com/search;_ylt=vxtyI8SB839BCZ7gDX2dfnnS;_ylu=vGiy5JCzC99BPMY4oEpTgEEI9kmy9c5gwPig79Kob-bCRcM?p=Premier+League+match+results+December+2026&btf=d 200
+2026-12-11 04:59:11,565 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:19,680 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:19,682 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:19,683 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:59:19,683 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:59:19,819 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20football 200
+2026-12-11 04:59:19,834 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+football&limit=1 200
+2026-12-11 04:59:20,289 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport+football 403
+2026-12-11 04:59:20,320 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-11 04:59:20,746 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport+football&source=web&tf=pd 200
+2026-12-11 04:59:20,754 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:24,128 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:24,131 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:24,132 [INFO] Validasi: 2x fetch_webpage sukses (minimum 3).
+2026-12-11 04:59:24,132 [INFO] URL yang berhasil di-fetch: {'https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html', 'https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html'}
+2026-12-11 04:59:24,132 [WARNING] Laporan tidak valid: Tidak ada judul '## 📊 LAPORAN MENDALAM'
+2026-12-11 04:59:24,132 [WARNING] Mengulang percobaan karena output tidak valid...
+2026-12-11 04:59:24,132 [INFO] Menjalankan agent (percobaan 2/2)...
+2026-12-11 04:59:24,143 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:26,922 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:26,923 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:26,925 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:59:26,925 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:59:26,976 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20economy%20geopolitics%20stock%20market%20crypto%20December%2010%2011%202026%20site%3Acnbc.com%20OR%20site%3Abbc.com 429
+2026-12-11 04:59:27,191 [INFO] response: https://grokipedia.com/api/typeahead?query=global+economy+geopolitics+stock+market+crypto+December+10+11+2026+site%3Acnbc.com+OR+site%3Abbc.com&limit=1 200
+2026-12-11 04:59:27,424 [INFO] response: https://search.yahoo.com/search;_ylt=vwrRDcSE1XIijpMYFnI-5yNE;_ylu=iV9tYoQcDbVSVGHMyBB34Q7DrKAMu7bannceWGyzsChhZIY?p=global+economy+geopolitics+stock+market+crypto+December+10+11+2026+site%3Acnbc.com+OR+site%3Abbc.com&btf=d 200
+2026-12-11 04:59:27,803 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:27,901 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 04:59:27,902 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Error code: 429
+2026-12-11 04:59:27,902 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 04:59:27,902 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 04:59:27,902 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 04:59:34,299 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:34,300 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 04:59:34,303 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:38,747 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:38,748 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:38,749 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 04:59:38,750 [WARNING] backend is not set. Using 'auto'
+2026-12-11 04:59:38,801 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20economy%20stock%20market%20geopolitics%20CNBC%20BBC%20December%202026 429
+2026-12-11 04:59:38,943 [INFO] response: https://grokipedia.com/api/typeahead?query=global+economy+stock+market+geopolitics+CNBC+BBC+December+2026&limit=1 200
+2026-12-11 04:59:39,194 [INFO] response: https://search.yahoo.com/search;_ylt=vFiIzETCFADtCrzEocbsWpKS;_ylu=z90alzClkYj6oDo46mAPZrduBkOavBfqinyDEFb7U5lYnBw?p=global+economy+stock+market+geopolitics+CNBC+BBC+December+2026&btf=d 200
+2026-12-11 04:59:39,686 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:39,774 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 04:59:39,775 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Error code: 429
+2026-12-11 04:59:39,775 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 04:59:39,775 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 04:59:39,775 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 04:59:42,639 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:42,639 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 04:59:42,642 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:42,721 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 04:59:42,722 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Error code: 429
+2026-12-11 04:59:42,722 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 04:59:42,722 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 04:59:42,722 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 04:59:54,565 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:54,566 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 04:59:54,569 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 04:59:58,704 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 04:59:58,704 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 04:59:58,706 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 05:00:10,194 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:00:10,195 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-11 05:00:10,197 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-11 05:00:55,247 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Request timed out.
+2026-12-11 05:00:55,248 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:00:58,876 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:00:58,877 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-11 05:00:58,879 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 05:00:58,879 [WARNING] backend is not set. Using 'auto'
+2026-12-11 05:00:58,954 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Aaljazeera.com%20economy%20geopolitics 429
+2026-12-11 05:00:59,046 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Aaljazeera.com+economy+geopolitics&limit=1 200
+2026-12-11 05:00:59,460 [INFO] response: https://www.mojeek.com/search?q=site%3Aaljazeera.com+economy+geopolitics 403
+2026-12-11 05:00:59,646 [INFO] response: https://www.startpage.com/ 200
+2026-12-11 05:00:59,735 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-11 05:00:59,788 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-11 05:01:00,302 [INFO] response: https://search.brave.com/search?q=site%3Aaljazeera.com+economy+geopolitics&source=web&tf=pd 200
+2026-12-11 05:01:00,696 [INFO] response: https://search.yahoo.com/search;_ylt=BCRP2_IU76Q47Cv2eYLknN8N;_ylu=tmUb1djN3VRAAmMegLZzXbuhYH8rGoVMSvA-l67wXhN3Feg?p=site%3Aaljazeera.com+economy+geopolitics&btf=d 200
+2026-12-11 05:01:01,022 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:04,394 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:04,397 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-11 05:01:04,398 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 05:01:04,398 [WARNING] backend is not set. Using 'auto'
+2026-12-11 05:01:04,550 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20economy%20markets%20December%2010%202026 200
+2026-12-11 05:01:04,637 [INFO] response: https://grokipedia.com/api/typeahead?query=global+economy+markets+December+10+2026&limit=1 200
+2026-12-11 05:01:04,865 [INFO] response: https://search.yahoo.com/search;_ylt=mkgmCLhCgYlTwCqORddMUh51;_ylu=fMe2_HTZl7hhV7BoOOW5B0xTjuFWRHiXbfy6Mwq1Pz_sTkQ?p=global+economy+markets+December+10+2026&btf=d 200
+2026-12-11 05:01:05,461 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:05,575 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 05:01:05,575 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-11 05:01:05,575 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 05:01:05,575 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 05:01:05,576 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 05:01:18,221 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:18,222 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 05:01:18,224 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:26,644 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:26,645 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-11 05:01:26,647 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:32,355 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:32,356 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-11 05:01:32,357 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-11 05:01:32,357 [WARNING] backend is not set. Using 'auto'
+2026-12-11 05:01:32,407 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/news%20world%20economy 429
+2026-12-11 05:01:32,579 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fnews+world+economy&limit=1 200
+2026-12-11 05:01:32,770 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-11 05:01:33,172 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fnews+world+economy 403
+2026-12-11 05:01:33,404 [INFO] response: https://search.yahoo.com/search;_ylt=JE34dYqLcymOCa7hB-53wv4M;_ylu=xDbnIWcazS6fyn_ThtmLRFtxco5OxVahfq70hEKqKvnfBn0?p=site%3Abbc.com%2Fnews+world+economy&btf=d 200
+2026-12-11 05:01:34,068 [INFO] response: https://www.startpage.com/ 200
+2026-12-11 05:01:34,162 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-11 05:01:34,279 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fnews+world+economy&source=web&tf=pd 429
+2026-12-11 05:01:34,294 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:34,386 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 05:01:34,387 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-11 05:01:34,387 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 05:01:34,387 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 05:01:34,387 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 05:01:38,437 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:38,438 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 05:01:38,440 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:38,524 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 05:01:38,525 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-11 05:01:38,525 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 05:01:38,525 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 05:01:38,525 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 05:01:40,503 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:40,504 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 05:01:40,506 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:40,598 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 05:01:40,599 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-11 05:01:40,599 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 05:01:40,599 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 05:01:40,599 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 05:01:45,173 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:45,174 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 05:01:45,176 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:49,521 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:49,522 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-11 05:01:49,524 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:49,611 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 05:01:49,612 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-11 05:01:49,612 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 05:01:49,612 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 05:01:49,612 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 05:01:59,596 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:01:59,597 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 05:01:59,600 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:01:59,712 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 05:01:59,712 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-11 05:01:59,712 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 05:01:59,712 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 05:01:59,712 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 05:02:08,722 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:02:08,723 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 05:02:08,726 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-11 05:02:08,879 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 05:02:08,880 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-11 05:02:08,880 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-11 05:02:08,880 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-11 05:02:08,880 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-11 05:02:18,590 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 05:02:18,591 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-11 05:02:18,592 [INFO] Validasi: 0x fetch_webpage sukses (minimum 3).
+2026-12-11 05:02:18,592 [INFO] URL yang berhasil di-fetch: {'https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html', 'https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html'}
+2026-12-11 05:02:18,592 [WARNING] Laporan tidak valid: Terlalu pendek (477 karakter, minimal 500)
+2026-12-11 05:02:18,592 [ERROR] ❌ Laporan hari ini gagal divalidasi (Terlalu pendek (477 karakter, minimal 500)). Tidak dikirim/disimpan untuk menjaga kualitas history.
+2026-12-11 05:02:18,592 [INFO] Mengirim laporan ke Telegram...
+2026-12-11 05:02:19,147 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
