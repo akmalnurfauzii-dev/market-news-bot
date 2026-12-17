@@ -97633,3 +97633,271 @@ Topik ini memicu gelombang diskusi ringan, candaan, hingga kritik jenaka di berb
 2026-12-16 20:37:33,089 [ERROR] ❌ Laporan hari ini gagal divalidasi (Hanya 0 URL whitelist ditemukan, minimal 3). Tidak dikirim/disimpan untuk menjaga kualitas history.
 2026-12-16 20:37:33,089 [INFO] Mengirim laporan ke Telegram...
 2026-12-16 20:37:33,791 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
+2026-12-17 03:51:30,470 [INFO] history.json dibersihkan dari entri rusak (5 entri tersisa).
+2026-12-17 03:51:30,470 [INFO] =======================================================
+2026-12-17 03:51:30,470 [INFO] MEMULAI ANALISA PASAR & BERITA GLOBAL OTOMATIS...
+2026-12-17 03:51:30,470 [INFO] =======================================================
+2026-12-17 03:51:30,470 [INFO] Menyiapkan AI dengan fallback chain multi‑model (stabil → murah, free tier saja)...
+2026-12-17 03:51:30,789 [INFO] Provider siap: Gemini dengan 4 model
+2026-12-17 03:51:30,797 [INFO] Provider siap: NVIDIA NIM dengan 2 model
+2026-12-17 03:51:30,801 [INFO] Provider siap: Z.AI dengan 1 model
+2026-12-17 03:51:30,805 [INFO] Provider siap: OpenRouter (auto-router gratis) dengan 1 model
+2026-12-17 03:51:30,809 [INFO] Provider siap: Groq (opsional) dengan 1 model
+2026-12-17 03:51:30,820 [INFO] Menjalankan agent (percobaan 1/2)...
+2026-12-17 03:51:30,836 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-17 03:51:56,366 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:51:56,374 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-17 03:51:56,407 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:51:56,407 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:51:56,682 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=geopolitics%20stock%20market%20crypto%20global%20economy%20December%202026%20CNBC%20BBC 200
+2026-12-17 03:51:56,738 [INFO] response: https://grokipedia.com/api/typeahead?query=geopolitics+stock+market+crypto+global+economy+December+2026+CNBC+BBC&limit=1 200
+2026-12-17 03:51:57,207 [INFO] response: https://www.mojeek.com/search?q=geopolitics+stock+market+crypto+global+economy+December+2026+CNBC+BBC 403
+2026-12-17 03:51:57,564 [INFO] response: https://search.yahoo.com/search;_ylt=YmClBNy8wPu8OSqQ7GHVMzbK;_ylu=FI03j0VM0lzMbhve7LMYVok7-EE7uhkI9YGtnrwWuL5MphM?p=geopolitics+stock+market+crypto+global+economy+December+2026+CNBC+BBC&btf=d 200
+2026-12-17 03:51:58,136 [INFO] response: https://search.brave.com/search?q=geopolitics+stock+market+crypto+global+economy+December+2026+CNBC+BBC&source=web&tf=pd 429
+2026-12-17 03:51:58,314 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:51:58,574 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:51:58,661 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:51:58,662 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-17 03:51:58,716 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=geopolitics%20stock%20market%20crypto%20global%20economy%20December%202026%20CNBC%20BBC 200
+2026-12-17 03:51:58,915 [INFO] response: https://grokipedia.com/api/typeahead?query=geopolitics+stock+market+crypto+global+economy+December+2026+CNBC+BBC&limit=1 200
+2026-12-17 03:51:59,124 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:51:59,368 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:51:59,434 [INFO] response: https://search.brave.com/search?q=geopolitics+stock+market+crypto+global+economy+December+2026+CNBC+BBC&source=web&tf=pd 429
+2026-12-17 03:51:59,627 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:51:59,908 [INFO] response: https://search.yahoo.com/search;_ylt=8G68CYfBkW1KQgNfDPzLfTFP;_ylu=H4qRo-kR3njhKXNa53l96OvsAkaqCFb9l1ASvMpa62-f2w8?p=geopolitics+stock+market+crypto+global+economy+December+2026+CNBC+BBC&btf=d 200
+2026-12-17 03:52:00,323 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-17 03:52:24,843 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:52:24,848 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.6-flash
+2026-12-17 03:52:24,850 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:52:24,850 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:52:24,905 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=markets%20stocks%20crypto%20site%3Acnbc.com 429
+2026-12-17 03:52:25,085 [INFO] response: https://grokipedia.com/api/typeahead?query=markets+stocks+crypto+site%3Acnbc.com&limit=1 200
+2026-12-17 03:52:25,349 [INFO] response: https://search.yahoo.com/search;_ylt=6T_6VrOvcJqIwyxhdv91QS1B;_ylu=TRIL0-vjxL0ZosDdvr7zXG-X1flDXicsDFBZjPtlwIGdG3I?p=markets+stocks+crypto+site%3Acnbc.com&btf=d 200
+2026-12-17 03:52:25,784 [INFO] response: https://search.brave.com/search?q=markets+stocks+crypto+site%3Acnbc.com&source=web&tf=pd 429
+2026-12-17 03:52:25,990 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:52:26,049 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:52:26,597 [INFO] response: https://www.mojeek.com/search?q=markets+stocks+crypto+site%3Acnbc.com 403
+2026-12-17 03:52:26,770 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:52:26,808 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-17 03:52:27,000 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=markets%20stocks%20crypto%20site%3Acnbc.com 200
+2026-12-17 03:52:27,012 [INFO] response: https://grokipedia.com/api/typeahead?query=markets+stocks+crypto+site%3Acnbc.com&limit=1 200
+2026-12-17 03:52:27,502 [INFO] response: https://www.mojeek.com/search?q=markets+stocks+crypto+site%3Acnbc.com 403
+2026-12-17 03:52:27,771 [INFO] response: https://search.yahoo.com/search;_ylt=6JaHgjDfk86kywGPyRPuPdhg;_ylu=phC2c61bKaApOiCefHsiPZKkwLYnM6F2hTEaV58X0XJTswE?p=markets+stocks+crypto+site%3Acnbc.com&btf=d 200
+2026-12-17 03:52:28,173 [INFO] response: https://search.brave.com/search?q=markets+stocks+crypto+site%3Acnbc.com&source=web&tf=pd 429
+2026-12-17 03:52:28,397 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:52:28,663 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:52:28,665 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-17 03:53:13,699 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Request timed out.
+2026-12-17 03:53:13,699 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-17 03:53:35,700 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:53:35,702 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-17 03:53:35,974 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-17 03:54:04,347 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:54:04,353 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-17 03:54:04,356 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-17 03:54:25,583 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:54:25,585 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-17 03:54:25,586 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:54:25,586 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:54:25,645 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20football 429
+2026-12-17 03:54:25,751 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+football&limit=1 200
+2026-12-17 03:54:25,827 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport+football&source=web&tf=pd 429
+2026-12-17 03:54:26,309 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport+football 403
+2026-12-17 03:54:26,540 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:54:26,625 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:54:26,832 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:54:27,111 [INFO] response: https://search.yahoo.com/search;_ylt=BJIlktwnOnuUgKbsbGoSbTZS;_ylu=LelrdVsQK-cRW7CamFhjOr-gWeDHYroBUPSnyyne90EDQoI?p=site%3Abbc.com%2Fsport+football&btf=d 200
+2026-12-17 03:54:27,510 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-17 03:55:03,851 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:03,857 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-17 03:55:04,072 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-17 03:55:04,490 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-17 03:55:04,491 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 503
+2026-12-17 03:55:04,491 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:06,106 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:06,108 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:06,109 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:55:06,110 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:55:06,200 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=technology%20AI%20news%20site%3Atheverge.com 429
+2026-12-17 03:55:06,430 [INFO] response: https://grokipedia.com/api/typeahead?query=technology+AI+news+site%3Atheverge.com&limit=1 200
+2026-12-17 03:55:06,508 [INFO] response: https://search.brave.com/search?q=technology+AI+news+site%3Atheverge.com&source=web&tf=pd 429
+2026-12-17 03:55:06,741 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:06,824 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:07,088 [INFO] response: https://search.yahoo.com/search;_ylt=8C1BMSOqRi_lt5ZwCRbASSkJ;_ylu=jAILOnPFJRDtJQ3QaxDYNTml_-RqCPWPkJZBMb7hc07gCsA?p=technology+AI+news+site%3Atheverge.com&btf=d 200
+2026-12-17 03:55:07,564 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:08,089 [INFO] response: https://www.mojeek.com/search?q=technology+AI+news+site%3Atheverge.com 403
+2026-12-17 03:55:08,090 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-17 03:55:08,265 [INFO] response: https://grokipedia.com/api/typeahead?query=technology+AI+news+site%3Atheverge.com&limit=1 200
+2026-12-17 03:55:08,287 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=technology%20AI%20news%20site%3Atheverge.com 200
+2026-12-17 03:55:08,559 [INFO] response: https://search.yahoo.com/search;_ylt=VNCsWZn_466peRkvWnvhRYdG;_ylu=t9BX8_FHEU9IOS-GJ3Jna4CM3SWVbmmMI5Fq7WiHPifnedg?p=technology+AI+news+site%3Atheverge.com&btf=d 200
+2026-12-17 03:55:09,272 [INFO] response: https://www.mojeek.com/search?q=technology+AI+news+site%3Atheverge.com 403
+2026-12-17 03:55:09,480 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:09,562 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:09,750 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:09,909 [INFO] response: https://search.brave.com/search?q=technology+AI+news+site%3Atheverge.com&source=web&tf=pd 429
+2026-12-17 03:55:09,931 [WARNING] Percobaan 2 gagal: No results found.
+2026-12-17 03:55:09,985 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=technology%20AI%20news%20site%3Atheverge.com 200
+2026-12-17 03:55:10,105 [INFO] response: https://grokipedia.com/api/typeahead?query=technology+AI+news+site%3Atheverge.com&limit=1 200
+2026-12-17 03:55:10,382 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:10,487 [INFO] response: https://search.brave.com/search?q=technology+AI+news+site%3Atheverge.com&source=web&tf=pw 429
+2026-12-17 03:55:11,000 [INFO] response: https://www.mojeek.com/search?q=technology+AI+news+site%3Atheverge.com 403
+2026-12-17 03:55:11,264 [INFO] response: https://search.yahoo.com/search;_ylt=XXiYujV_x6nbBEDopr2f97Qk;_ylu=Sx2r8NwsM_HIMnvMUvwtOz-lSoN-5cQLYgS9NEhWP4kvp4U?p=technology+AI+news+site%3Atheverge.com&btf=w 200
+2026-12-17 03:55:11,849 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:11,932 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:11,933 [WARNING] Percobaan 3 gagal: No results found.
+2026-12-17 03:55:11,934 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:12,755 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:12,760 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:12,762 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:55:12,762 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:55:12,816 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=tech%20AI%20news%20site%3Atechcrunch.com 429
+2026-12-17 03:55:12,927 [INFO] response: https://grokipedia.com/api/typeahead?query=tech+AI+news+site%3Atechcrunch.com&limit=1 200
+2026-12-17 03:55:13,040 [INFO] response: https://search.brave.com/search?q=tech+AI+news+site%3Atechcrunch.com&source=web&tf=pd 429
+2026-12-17 03:55:13,596 [INFO] response: https://www.mojeek.com/search?q=tech+AI+news+site%3Atechcrunch.com 403
+2026-12-17 03:55:13,866 [INFO] response: https://search.yahoo.com/search;_ylt=bH8ixYZBqXHQnTfjMmCx80sU;_ylu=iUZE3Gq63oBqYs-hzBQ57SmH5gJbXK_RkD2F5_Ss7BdGdPc?p=tech+AI+news+site%3Atechcrunch.com&btf=d 200
+2026-12-17 03:55:14,313 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:14,551 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:14,638 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:14,639 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-17 03:55:14,694 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=tech%20AI%20news%20site%3Atechcrunch.com 429
+2026-12-17 03:55:14,805 [INFO] response: https://grokipedia.com/api/typeahead?query=tech+AI+news+site%3Atechcrunch.com&limit=1 200
+2026-12-17 03:55:15,002 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:15,062 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:15,133 [INFO] response: https://search.brave.com/search?q=tech+AI+news+site%3Atechcrunch.com&source=web&tf=pd 429
+2026-12-17 03:55:15,379 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:15,875 [INFO] response: https://www.mojeek.com/search?q=tech+AI+news+site%3Atechcrunch.com 403
+2026-12-17 03:55:16,151 [INFO] response: https://search.yahoo.com/search;_ylt=IIqo5pFQToTBxbFswm0OMbvs;_ylu=yqVXD7kdamThjq8b9uVtt7XviBJHv6ITvBKQQGMzSzaxu_k?p=tech+AI+news+site%3Atechcrunch.com&btf=d 200
+2026-12-17 03:55:16,369 [WARNING] Percobaan 2 gagal: No results found.
+2026-12-17 03:55:16,532 [INFO] response: https://grokipedia.com/api/typeahead?query=tech+AI+news+site%3Atechcrunch.com&limit=1 200
+2026-12-17 03:55:16,555 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=tech%20AI%20news%20site%3Atechcrunch.com 200
+2026-12-17 03:55:16,735 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:17,273 [INFO] response: https://www.mojeek.com/search?q=tech+AI+news+site%3Atechcrunch.com 403
+2026-12-17 03:55:17,485 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:17,568 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:17,634 [INFO] response: https://search.brave.com/search?q=tech+AI+news+site%3Atechcrunch.com&source=web&tf=pw 429
+2026-12-17 03:55:17,903 [INFO] response: https://search.yahoo.com/search;_ylt=5PxSDrRddHt3ZAZDDfNO4dDb;_ylu=8Ay3ekQ8QyoA0oxhasB48OJs0C82oi0rGJuzhRAoiXUkWGE?p=tech+AI+news+site%3Atechcrunch.com&btf=w 200
+2026-12-17 03:55:18,292 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:19,299 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:19,303 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:19,407 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:21,270 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:21,271 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:21,273 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:55:21,273 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:55:21,327 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=IHSG%20hari%20ini%20kurs%20Rupiah%20berita%20ekonomi%2017%20Desember%202026 429
+2026-12-17 03:55:21,539 [INFO] response: https://grokipedia.com/api/typeahead?query=IHSG+hari+ini+kurs+Rupiah+berita+ekonomi+17+Desember+2026&limit=1 200
+2026-12-17 03:55:21,822 [INFO] response: https://search.yahoo.com/search;_ylt=NJz27LUnlZ7lF7KaSlT7pBzM;_ylu=FCs5KIZEs8-dRFNcLDLe_PRwApn8uFqt2Xkx_vUyhx2UBmc?p=IHSG+hari+ini+kurs+Rupiah+berita+ekonomi+17+Desember+2026&btf=d 200
+2026-12-17 03:55:22,822 [INFO] response: https://www.mojeek.com/search?q=IHSG+hari+ini+kurs+Rupiah+berita+ekonomi+17+Desember+2026 403
+2026-12-17 03:55:23,059 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:23,240 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=d951e80ee5a089044967e24ba471a187&bds_t=1797479723Tf5a0ea41f42840cf7fb4a18d3639fe942caf8a7b9a5cb1b0bcc1597735a097d1&bds_s=ccc91d5cdda34ea9b25e64ad96ee4f18&abe=0&qadf=moderate&segment=organic&abp=1&abd=0&with_date=d&language=english&lui=english&sc=&qsr=en_US&t=device&query=IHSG+hari+ini+kurs+Rupiah+berita+ekonomi+17+Desember+2026&cat=web&cmd=gen_page 200
+2026-12-17 03:55:23,338 [INFO] response: https://search.brave.com/search?q=IHSG+hari+ini+kurs+Rupiah+berita+ekonomi+17+Desember+2026&source=web&tf=pd 429
+2026-12-17 03:55:23,664 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:23,703 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-17 03:55:23,892 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=IHSG%20hari%20ini%20kurs%20Rupiah%20berita%20ekonomi%2017%20Desember%202026 200
+2026-12-17 03:55:23,980 [INFO] response: https://grokipedia.com/api/typeahead?query=IHSG+hari+ini+kurs+Rupiah+berita+ekonomi+17+Desember+2026&limit=1 200
+2026-12-17 03:55:24,251 [INFO] response: https://search.yahoo.com/search;_ylt=W94bLkuyQ9WiMgMHWDz2PXEw;_ylu=u4tZtd9Nw6SuA_9AYm1OUpsOa4Wp0Oi4WpTAAjzLYdAOPPE?p=IHSG+hari+ini+kurs+Rupiah+berita+ekonomi+17+Desember+2026&btf=d 200
+2026-12-17 03:55:24,685 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:25,942 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:25,944 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:25,945 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:55:25,945 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:55:26,124 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=IHSG%20kurs%20Rupiah%20hari%20ini%20site%3Acnbcindonesia.com 200
+2026-12-17 03:55:26,167 [INFO] response: https://grokipedia.com/api/typeahead?query=IHSG+kurs+Rupiah+hari+ini+site%3Acnbcindonesia.com&limit=1 200
+2026-12-17 03:55:26,322 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:26,407 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:26,582 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:26,891 [INFO] response: https://search.yahoo.com/search;_ylt=tCSFn-m4p9MedD0VGwoHH-bb;_ylu=F4DuUX4rHY-xofLDDMkr9Tl9Zg6O4f9Xg9EY3XX16dJpYjg?p=IHSG+kurs+Rupiah+hari+ini+site%3Acnbcindonesia.com&btf=d 200
+2026-12-17 03:55:27,776 [INFO] response: https://www.mojeek.com/search?q=IHSG+kurs+Rupiah+hari+ini+site%3Acnbcindonesia.com 403
+2026-12-17 03:55:27,878 [INFO] response: https://search.brave.com/search?q=IHSG+kurs+Rupiah+hari+ini+site%3Acnbcindonesia.com&source=web&tf=pd 429
+2026-12-17 03:55:27,882 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:29,176 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:29,180 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:29,182 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:55:29,182 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:55:29,243 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Timnas%20Indonesia%20kabar%20terbaru%20site%3Abola.com 429
+2026-12-17 03:55:29,397 [INFO] response: https://grokipedia.com/api/typeahead?query=Timnas+Indonesia+kabar+terbaru+site%3Abola.com&limit=1 200
+2026-12-17 03:55:29,908 [INFO] response: https://www.mojeek.com/search?q=Timnas+Indonesia+kabar+terbaru+site%3Abola.com 403
+2026-12-17 03:55:30,101 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:30,358 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:30,444 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:30,801 [INFO] response: https://search.yahoo.com/search;_ylt=iM0GeruLBrO2jYrMJpTucN9w;_ylu=37dbyo8KNnWA2orJekplzJqWKysJNuaphhhVSHvBd47lQhc?p=Timnas+Indonesia+kabar+terbaru+site%3Abola.com&btf=d 200
+2026-12-17 03:55:31,302 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:32,465 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:32,467 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:32,468 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:55:32,468 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:55:32,669 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20trending%20viral%20Indonesia%2016%2017%20Desember%202026%20site%3Adetik.com 200
+2026-12-17 03:55:32,774 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&limit=1 200
+2026-12-17 03:55:33,235 [INFO] response: https://www.mojeek.com/search?q=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com 403
+2026-12-17 03:55:33,502 [INFO] response: https://search.yahoo.com/search;_ylt=0Gby2XolnvYJEdx0Y2FRXACv;_ylu=6lOsJC7B5gnZxOEukfXxvZA8Di98R-a-LyqtiSGUvjk_u9c?p=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&btf=d 200
+2026-12-17 03:55:34,144 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:34,216 [INFO] response: https://search.brave.com/search?q=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&source=web&tf=pd 429
+2026-12-17 03:55:34,534 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:34,628 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:34,628 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-17 03:55:34,683 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20trending%20viral%20Indonesia%2016%2017%20Desember%202026%20site%3Adetik.com 429
+2026-12-17 03:55:34,907 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&limit=1 200
+2026-12-17 03:55:35,112 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:35,198 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:35,260 [INFO] response: https://search.brave.com/search?q=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&source=web&tf=pd 429
+2026-12-17 03:55:35,469 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:35,752 [INFO] response: https://search.yahoo.com/search;_ylt=FYkixAeh226rh96rwiIeE_3o;_ylu=W88UcPO_8hruASt8i9P6SylT0tmyh9VFZciCrIRVz6FOhjY?p=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&btf=d 200
+2026-12-17 03:55:36,573 [INFO] response: https://www.mojeek.com/search?q=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com 403
+2026-12-17 03:55:36,573 [WARNING] Percobaan 2 gagal: No results found.
+2026-12-17 03:55:36,781 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20trending%20viral%20Indonesia%2016%2017%20Desember%202026%20site%3Adetik.com 200
+2026-12-17 03:55:36,852 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&limit=1 200
+2026-12-17 03:55:36,915 [INFO] response: https://search.brave.com/search?q=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&source=web&tf=pw 429
+2026-12-17 03:55:37,183 [INFO] response: https://search.yahoo.com/search;_ylt=m4qfjt5GXEKWL6iECbFYTGZ-;_ylu=Rg1JkJt2b3HJ2B9PzCr7ruEUuraywxEF_I-UiP1hOVn6hig?p=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com&btf=w 200
+2026-12-17 03:55:37,827 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:37,888 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-17 03:55:38,081 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-17 03:55:38,575 [INFO] response: https://www.mojeek.com/search?q=berita+trending+viral+Indonesia+16+17+Desember+2026+site%3Adetik.com 403
+2026-12-17 03:55:38,576 [WARNING] Percobaan 3 gagal: No results found.
+2026-12-17 03:55:38,577 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:39,420 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:39,425 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:39,427 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-17 03:55:39,427 [WARNING] backend is not set. Using 'auto'
+2026-12-17 03:55:39,482 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20Indonesia%2016%2017%20Desember%202026 429
+2026-12-17 03:55:39,659 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+Indonesia+16+17+Desember+2026&limit=1 200
+2026-12-17 03:55:39,767 [INFO] response: https://search.brave.com/search?q=berita+viral+Indonesia+16+17+Desember+2026&source=web&tf=pd 429
+2026-12-17 03:55:39,980 [INFO] response: https://www.startpage.com/ 200
+2026-12-17 03:55:40,153 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=d951e80ee5a089044967e24ba471a187&bds_t=1797479740Tff872f6f51bfc9a01b50c2a9a4ddae51c50eced4f43276a2c88f0984e088e7ec&bds_s=02c3bc39e50748969677f642ee071629&qadf=moderate&qsr=en_US&abp=1&language=english&t=device&with_date=d&abe=0&abd=0&lui=english&sc=&segment=organic&query=berita+viral+Indonesia+16+17+Desember+2026&cat=web&cmd=gen_page 200
+2026-12-17 03:55:40,426 [INFO] response: https://search.yahoo.com/search;_ylt=rQR-AMqRxR-5C5ovvBMn8nzX;_ylu=m7p9sLXQ0YxIStVwbp4A29OmgD3EFl9cTJUj-vpkd-i8Kug?p=berita+viral+Indonesia+16+17+Desember+2026&btf=d 200
+2026-12-17 03:55:40,919 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-17 03:55:45,458 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-17 03:55:45,462 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-17 03:55:45,469 [INFO] Validasi: 3x fetch_webpage sukses (minimum 3).
+2026-12-17 03:55:45,469 [INFO] URL yang berhasil di-fetch: {'https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/', 'https://www.bbc.com/sport/football/live/c64gnr8m9yykt', 'https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html'}
+2026-12-17 03:55:45,470 [INFO] Validasi LULUS — laporan berbasis riset nyata dan format benar.
+2026-12-17 03:55:45,470 [INFO] LAPORAN FINAL:
+2026-12-17 03:55:45,470 [INFO] ## 📊 LAPORAN MENDALAM — 17 DECEMBER 2026
+
+### Geopolitik & Ekonomi Global
+Pasar saham AS mengalami tekanan berat di pertengahan Desember 2026. Berdasarkan laporan **CNBC** pada 16 Desember 2026 (https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html), beberapa emiten besar mencatatkan penurunan signifikan. Salah satunya, MillerKnoll merosot lebih dari 17% setelah memangkas panduan fiskal tahunannya, sementara saham homebuilder Lennar turun sekitar 9% akibat pendapatan kuartal keempat yang tidak memenuhi ekspektasi Wall Street.
+
+Di sektor finansial, S&P Global memangkas peringkat kredit Icahn Enterprises L.P. menjadi B- dari B+, menyebabkan saham perusahaan jatuh 15%. Analis kredit Jeremy Guo menyatakan, "These a factors, along with heightened uncertainty around capital allocation and financial policy, have hurt IEP's standing in the credit markets meaningfully, resulting in sharply lower financial flexibility and elevated refinancing or repayment risks associated with its upcoming debt maturities." Situasi ini mencerminkan tingginya ketidakpastian pasar terhadap arus kas dan kebijakan modal perusahaan-perusahaan besar di tengah iklim ekonomi global yang menantang.
+
+### Olahraga Global
+Kompetisi UEFA Women’s Champions League memasuki babak krusial. Seperti dilaporkan oleh **BBC Sport** (16-17 Desember 2026, https://www.bbc.com/sport/football/live/c64gnr8m9yykt), fase liga telah berakhir dengan hasil yang bervariasi bagi klub-klub papan atas. Chelsea berhasil mengamankan tempat di perempat final setelah kemenangan meyakinkan 4-0 atas Leuven.
+
+Sementara itu, meskipun Arsenal dan Manchester City berhasil mencatatkan kemenangan di laga terakhir mereka, hasil tersebut belum cukup untuk langsung melaju ke babak delapan besar, sehingga keduanya harus menempuh babak play-off. Drawing untuk babak selanjutnya dijadwalkan akan dilakukan pada hari Jumat mendatang. Performa tim-tim ini menunjukkan betapa ketatnya persaingan di level tertinggi sepak bola wanita Eropa musim ini.
+
+### Teknologi & AI Terbaru
+Sebuah perkembangan besar terjadi dalam regulasi AI. Pada 16 Desember 2026, **TechCrunch** (https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/) melaporkan bahwa Google sepakat membayar denda sebesar $1 miliar untuk menyelesaikan gugatan FTC terkait pelanggaran perlindungan data anak (COPPA). 
+
+Sebagai bagian dari penyelesaian tersebut, Google kini memberi wewenang kepada administrator sekolah K-12 untuk menonaktifkan fitur AI, seperti AI Overviews, dalam layanan Google Search mereka. Chris Phillips, VP & General Manager untuk Education di Google, menyatakan, “We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.” Perubahan ini menandai pergeseran signifikan dari sikap perusahaan sebelumnya yang mengklaim fitur AI dan pencarian terlalu terintegrasi untuk dipisahkan.
+
+### Indonesia Update
+a) Ekonomi: Pasar modal Indonesia mengalami tekanan, dengan Indeks Harga Saham Gabungan (IHSG) mencatat penurunan 0,87% pada 16 Desember 2026 dan tercatat melemah selama tiga hari berturut-turut. Data dari **CNBC Indonesia** (16-17 Desember 2026, https://www.cnbcindonesia.com/market/20261217064326-17-794926/ihsg-loyo-3-hari-asing-ramai-ramai-lepas-saham-ini) menunjukkan aksi jual bersih oleh investor asing mencapai Rp356,28 miliar.
+
+b) Olahraga: Sektor teknologi mulai menyentuh sepak bola nasional. Melalui **Bola.com** (11-17 Desember 2026, https://www.bola.com/tag/pssi), diumumkan kemitraan strategis selama tiga tahun antara PSSI dan Google. Kemitraan ini bertujuan menghadirkan inovasi teknologi AI (Gemini dan Google Search) bagi Timnas Indonesia, sekaligus meningkatkan pengalaman interaktif bagi para penggemar Tim Garuda dalam mengikuti perjalanan tim nasional.
+
+### Trending Indonesia
+Topik yang sedang hangat di Indonesia hari ini, 17 Desember 2026, adalah tren penurunan harga emas batangan Antam. Dilansir oleh **Kompas.com** (https://www.kompas.com/tag/desember-2026), harga emas Antam hari ini dilaporkan anjlok sebesar Rp 25.000 per gram. Fenomena penurunan harga emas ini menjadi sorotan masyarakat luas, terutama bagi para investor ritel domestik yang tengah memantau fluktuasi harga komoditas logam mulia di akhir tahun.
+2026-12-17 03:55:45,470 [INFO] Mengirim laporan ke Telegram...
+2026-12-17 03:55:45,471 [INFO] Pesan dipecah jadi 2 bagian.
+2026-12-17 03:55:46,226 [INFO] ✅ Bagian 1/2 terkirim (Markdown)!
+2026-12-17 03:55:47,980 [INFO] ✅ Bagian 2/2 terkirim (Markdown)!
+2026-12-17 03:55:48,981 [INFO] History disimpan (5 entri).
+2026-12-17 03:55:48,981 [INFO] Selesai — laporan terkirim dan history disimpan.
