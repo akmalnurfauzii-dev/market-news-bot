@@ -100741,3 +100741,333 @@ Topik yang sedang ramai dibicarakan di Indonesia berkaitan dengan verifikasi fak
 2026-12-21 20:36:06,453 [ERROR] ❌ Laporan hari ini gagal divalidasi (Terlalu pendek (130 karakter, minimal 500)). Tidak dikirim/disimpan untuk menjaga kualitas history.
 2026-12-21 20:36:06,453 [INFO] Mengirim laporan ke Telegram...
 2026-12-21 20:36:07,032 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
+2026-12-22 04:48:19,639 [INFO] history.json dibersihkan dari entri rusak (5 entri tersisa).
+2026-12-22 04:48:19,639 [INFO] =======================================================
+2026-12-22 04:48:19,639 [INFO] MEMULAI ANALISA PASAR & BERITA GLOBAL OTOMATIS...
+2026-12-22 04:48:19,639 [INFO] =======================================================
+2026-12-22 04:48:19,639 [INFO] Menyiapkan AI dengan fallback chain multi‑model (stabil → murah, free tier saja)...
+2026-12-22 04:48:20,128 [INFO] Provider siap: Gemini dengan 4 model
+2026-12-22 04:48:20,139 [INFO] Provider siap: NVIDIA NIM dengan 2 model
+2026-12-22 04:48:20,144 [INFO] Provider siap: Z.AI dengan 1 model
+2026-12-22 04:48:20,150 [INFO] Provider siap: OpenRouter (auto-router gratis) dengan 1 model
+2026-12-22 04:48:20,155 [INFO] Provider siap: Groq (opsional) dengan 1 model
+2026-12-22 04:48:20,169 [INFO] Menjalankan agent (percobaan 1/2)...
+2026-12-22 04:48:20,190 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-22 04:49:05,284 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Request timed out.
+2026-12-22 04:49:05,284 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:49:11,008 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:49:11,012 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:49:11,054 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:49:11,054 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:49:11,232 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20economy%20geopolitics%20stocks%20crypto%20December%202026%20CNBC%20BBC 200
+2026-12-22 04:49:11,289 [INFO] response: https://grokipedia.com/api/typeahead?query=global+economy+geopolitics+stocks+crypto+December+2026+CNBC+BBC&limit=1 200
+2026-12-22 04:49:11,404 [INFO] response: https://search.yahoo.com/search;_ylt=-oBEiXXDwkHouw1u0tHWDRBh;_ylu=n4djUXT9x1nsUQHdtcHW2ZAs1jtTua_PXG3UbWsYYW_2kv8?p=global+economy+geopolitics+stocks+crypto+December+2026+CNBC+BBC&btf=d 200
+2026-12-22 04:49:12,007 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:49:12,122 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:49:12,230 [INFO] response: https://search.brave.com/search?q=global+economy+geopolitics+stocks+crypto+December+2026+CNBC+BBC&source=web&tf=pd 429
+2026-12-22 04:49:12,543 [INFO] response: https://www.mojeek.com/search?q=global+economy+geopolitics+stocks+crypto+December+2026+CNBC+BBC 403
+2026-12-22 04:49:12,545 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:49:14,112 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:49:14,115 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:49:14,117 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:49:14,117 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:49:14,128 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20markets%20economy%20stocks%20geopolitics 429
+2026-12-22 04:49:14,254 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+markets+economy+stocks+geopolitics&limit=1 200
+2026-12-22 04:49:14,559 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+markets+economy+stocks+geopolitics 403
+2026-12-22 04:49:14,631 [INFO] response: https://search.yahoo.com/search;_ylt=1Fus9sjeYwd1GJ9IsfHpXLDM;_ylu=Mx7hSFseii6_JVCJIJupDlNVVh_DZG74fdRAtinXrhutAPk?p=site%3Acnbc.com+markets+economy+stocks+geopolitics&btf=d 200
+2026-12-22 04:49:15,051 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+markets+economy+stocks+geopolitics&source=web&tf=pd 429
+2026-12-22 04:49:15,122 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:49:15,170 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:49:15,222 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:49:15,223 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-22 04:49:15,349 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20markets%20economy%20stocks%20geopolitics 200
+2026-12-22 04:49:15,356 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+markets+economy+stocks+geopolitics&limit=1 200
+2026-12-22 04:49:15,451 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+markets+economy+stocks+geopolitics&source=web&tf=pd 429
+2026-12-22 04:49:15,529 [INFO] response: https://search.yahoo.com/search;_ylt=63_zpOtN3ybS-YJfVAGr-qe2;_ylu=J_YfQv66U5IwRS0gbFTuo9B_ouq4wCtOyE4aRpVtXtt8uME?p=site%3Acnbc.com+markets+economy+stocks+geopolitics&btf=d 200
+2026-12-22 04:49:15,862 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:49:15,921 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:49:16,202 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+markets+economy+stocks+geopolitics 403
+2026-12-22 04:49:16,280 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:49:16,281 [WARNING] Percobaan 2 gagal: No results found.
+2026-12-22 04:49:16,291 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20markets%20economy%20stocks%20geopolitics 200
+2026-12-22 04:49:16,408 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+markets+economy+stocks+geopolitics&limit=1 200
+2026-12-22 04:49:16,483 [INFO] response: https://search.yahoo.com/search;_ylt=_Y4-KKg2mY-blFsptj8CDai5;_ylu=VmSj1RtEDTdjdDXjc4FgP1cpRi3cO0AP9upkQCODMuL6XLM?p=site%3Acnbc.com+markets+economy+stocks+geopolitics&btf=w 200
+2026-12-22 04:49:16,908 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:49:17,934 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:49:17,939 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:49:18,217 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:49:19,838 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:49:19,841 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:49:19,843 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:49:19,843 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:49:20,006 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20War%20upsets%20and%20upheaval%20Defining%20geopolitical%20moments%20of%202026 200
+2026-12-22 04:49:20,035 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&limit=1 200
+2026-12-22 04:49:20,344 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026 403
+2026-12-22 04:49:20,402 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:49:20,452 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:49:20,545 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&source=web&tf=pd 429
+2026-12-22 04:49:20,664 [INFO] response: https://search.yahoo.com/search;_ylt=Gt9LyCDIoWrHglA7qkCu36ao;_ylu=B8aQ3r1gcUs0BjCrpaaZkOIt8HqP0CSHZNKv8b5YfPU7VkA?p=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&btf=d 200
+2026-12-22 04:49:21,161 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:49:21,162 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-22 04:49:21,273 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20War%20upsets%20and%20upheaval%20Defining%20geopolitical%20moments%20of%202026 200
+2026-12-22 04:49:21,400 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&limit=1 200
+2026-12-22 04:49:21,503 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:49:21,833 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026 403
+2026-12-22 04:49:21,903 [INFO] response: https://search.yahoo.com/search;_ylt=mmqh3ZK8pRggiEetwJDHAOuu;_ylu=0waPRoWvvm5nP8dC437byb9mOREWF4Vh36wsWVEJanLyYqg?p=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&btf=d 200
+2026-12-22 04:49:22,406 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=efa67550318a95db39354aa6f819cd07&bds_t=1797914962Te518dcc270971548a00acc1408edad9508353361780a0d56084c52585f8ee634&bds_s=dbc3d36ee8ed421a93e2b75521563209&language=english&lui=english&t=device&query=&cat=web&sc=2MMOuFQUsfnXSa0CGNg5L9tocoO336sL9dSyn1wx8I5OwiqXSWrQaoauAD0i625VIztOEb1BuyF6yrFb52ZgI3kEfucGzW41JYyF&cmd=gen_page 200
+2026-12-22 04:49:22,605 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=efa67550318a95db39354aa6f819cd07&bds_t=1797914962Te518dcc270971548a00acc1408edad9508353361780a0d56084c52585f8ee634&bds_s=188352a0afc24313b05940a74124169c&qadf=moderate&qsr=en_US&lui=english&abp=1&segment=organic&abd=0&with_date=d&language=english&abe=0&sc=&t=device&query=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&cat=web&cmd=gen_page 200
+2026-12-22 04:49:23,186 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&source=web&tf=pd 429
+2026-12-22 04:49:23,189 [WARNING] Percobaan 2 gagal: No results found.
+2026-12-22 04:49:23,200 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20War%20upsets%20and%20upheaval%20Defining%20geopolitical%20moments%20of%202026 200
+2026-12-22 04:49:23,401 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&limit=1 200
+2026-12-22 04:49:23,447 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:49:23,500 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:49:23,594 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&source=web&tf=pw 429
+2026-12-22 04:49:23,882 [INFO] response: https://www.mojeek.com/search?q=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026 403
+2026-12-22 04:49:23,943 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:49:24,018 [INFO] response: https://search.yahoo.com/search;_ylt=e3qL64OHpgQkuucB8B7jR2VV;_ylu=kg4Mq43Yvq6ruZCuFaf7JjqDTQ6my0bOl-3TugatlGFUbiU?p=site%3Acnbc.com+War+upsets+and+upheaval+Defining+geopolitical+moments+of+2026&btf=w 200
+2026-12-22 04:49:24,403 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:49:49,092 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:49:49,096 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:49:50,383 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:00,512 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:00,516 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:00,518 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:50:00,518 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:50:00,653 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20football%20Premier%20League%20results%20December%202026 200
+2026-12-22 04:50:00,695 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+football+Premier+League+results+December+2026&limit=1 200
+2026-12-22 04:50:00,786 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport+football+Premier+League+results+December+2026&source=web&tf=pd 429
+2026-12-22 04:50:00,948 [INFO] response: https://search.yahoo.com/search;_ylt=L43keZIFRUjnp3XZkktexIE2;_ylu=evsUqxOiSxQkiZjHjW5KUYJbKssjqv1gX3CWssDvdAEDOmQ?p=site%3Abbc.com%2Fsport+football+Premier+League+results+December+2026&btf=d 200
+2026-12-22 04:50:01,846 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport+football+Premier+League+results+December+2026 403
+2026-12-22 04:50:01,904 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:50:01,997 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:50:02,000 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:05,887 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:05,891 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:05,893 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:50:05,893 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:50:06,022 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20football%20December%202026 200
+2026-12-22 04:50:06,026 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+football+December+2026&limit=1 200
+2026-12-22 04:50:06,121 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport+football+December+2026&source=web&tf=pd 429
+2026-12-22 04:50:06,181 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:50:06,231 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:50:06,513 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport+football+December+2026 403
+2026-12-22 04:50:06,558 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:50:06,712 [INFO] response: https://search.yahoo.com/search;_ylt=bhfY8l5aBUF_6l7Y2nXemn3u;_ylu=Y6IVYAYbvshP-C2KTnpATiqz_sxGp956C89kOT9I0rLt94M?p=site%3Abbc.com%2Fsport+football+December+2026&btf=d 200
+2026-12-22 04:50:07,117 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:10,175 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:10,180 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:10,182 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:50:10,182 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:50:10,333 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport/football%20transfers%20news 200
+2026-12-22 04:50:10,346 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport%2Ffootball+transfers+news&limit=1 200
+2026-12-22 04:50:10,680 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+transfers+news 403
+2026-12-22 04:50:10,764 [INFO] response: https://search.yahoo.com/search;_ylt=x6AXIuTkbthjdf6H7YOX1QwJ;_ylu=XldhJzYN7PSBMQ1nbZn-Lhahiu_NNw8HXOYqwe3GEtCmjgE?p=site%3Abbc.com%2Fsport%2Ffootball+transfers+news&btf=d 200
+2026-12-22 04:50:11,267 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+transfers+news&source=web&tf=pd 429
+2026-12-22 04:50:11,317 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:50:11,376 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:50:11,379 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:13,500 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:13,504 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:13,779 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:18,299 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:18,302 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:18,304 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:50:18,304 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:50:18,432 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Aespn.com%20soccer%20December%202026%20match%20transfers 200
+2026-12-22 04:50:18,471 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Aespn.com+soccer+December+2026+match+transfers&limit=1 200
+2026-12-22 04:50:18,541 [INFO] response: https://search.yahoo.com/search;_ylt=63mXFG1maWTmuGSB-zucicpN;_ylu=PpN7d_iJVaAFxLRrT1xZJXTJ5Dy1HugFDwvctvPx8yrdPMM?p=site%3Aespn.com+soccer+December+2026+match+transfers&btf=d 200
+2026-12-22 04:50:19,239 [INFO] response: https://www.mojeek.com/search?q=site%3Aespn.com+soccer+December+2026+match+transfers 403
+2026-12-22 04:50:19,299 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:50:19,341 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:50:19,406 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:50:19,504 [INFO] response: https://search.brave.com/search?q=site%3Aespn.com+soccer+December+2026+match+transfers&source=web&tf=pd 429
+2026-12-22 04:50:19,508 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-22 04:50:19,631 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Aespn.com%20soccer%20December%202026%20match%20transfers 200
+2026-12-22 04:50:19,675 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Aespn.com+soccer+December+2026+match+transfers&limit=1 200
+2026-12-22 04:50:19,719 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:50:19,990 [INFO] response: https://www.mojeek.com/search?q=site%3Aespn.com+soccer+December+2026+match+transfers 403
+2026-12-22 04:50:20,107 [INFO] response: https://search.yahoo.com/search;_ylt=7IdwaPJNohMu4UdsypwYfZfY;_ylu=UV221t_8LiaANh72maDhtxG4VRBOXOHYTbJ6gPn4g-VDw_4?p=site%3Aespn.com+soccer+December+2026+match+transfers&btf=d 200
+2026-12-22 04:50:20,650 [INFO] response: https://search.brave.com/search?q=site%3Aespn.com+soccer+December+2026+match+transfers&source=web&tf=pd 429
+2026-12-22 04:50:20,699 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:50:20,830 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=efa67550318a95db39354aa6f819cd07&bds_t=1797915020T11a8dd8c1098f66fbe6e4739efeb6400ecea7f72d67546dbcaf50488d27b443d&bds_s=68ead190ed2943d59453c3d48dba8e01&with_date=d&lui=english&t=device&abe=0&qadf=moderate&segment=organic&language=english&abp=1&qsr=en_US&sc=&abd=0&query=site%3Aespn.com+soccer+December+2026+match+transfers&cat=web&cmd=gen_page 200
+2026-12-22 04:50:20,832 [WARNING] Percobaan 2 gagal: No results found.
+2026-12-22 04:50:20,842 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Aespn.com%20soccer%20December%202026%20match%20transfers 200
+2026-12-22 04:50:21,161 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Aespn.com+soccer+December+2026+match+transfers&limit=1 200
+2026-12-22 04:50:21,254 [INFO] response: https://search.brave.com/search?q=site%3Aespn.com+soccer+December+2026+match+transfers&source=web&tf=pw 429
+2026-12-22 04:50:21,304 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:50:21,386 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:50:21,683 [INFO] response: https://www.mojeek.com/search?q=site%3Aespn.com+soccer+December+2026+match+transfers 403
+2026-12-22 04:50:21,758 [INFO] response: https://search.yahoo.com/search;_ylt=r_w6wN4QRXQsdPvTisuwyuBS;_ylu=qTyVfsHz2BdRU_R_B6hqiargUaWVhjOwn9jFOoOhC4BHq4A?p=site%3Aespn.com+soccer+December+2026+match+transfers&btf=w 200
+2026-12-22 04:50:22,160 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:26,221 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:26,226 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:26,290 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:30,869 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:30,873 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:30,875 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:50:30,875 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:50:30,885 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Askysports.com%20football%20December%202026%20news 429
+2026-12-22 04:50:31,020 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Askysports.com+football+December+2026+news&limit=1 200
+2026-12-22 04:50:31,141 [INFO] response: https://search.brave.com/search?q=site%3Askysports.com+football+December+2026+news&source=web&tf=pd 429
+2026-12-22 04:50:31,183 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:50:31,252 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:50:31,290 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:50:31,572 [INFO] response: https://www.mojeek.com/search?q=site%3Askysports.com+football+December+2026+news 403
+2026-12-22 04:50:31,651 [INFO] response: https://search.yahoo.com/search;_ylt=5w93RUDUMoz0r_mDTfiXDdE0;_ylu=HgC1U1xzvc7DxIrAacXhak8yxxM_3LzwAimnoGFGKjgJaok?p=site%3Askysports.com+football+December+2026+news&btf=d 200
+2026-12-22 04:50:32,075 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:41,158 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:41,163 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:41,758 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:50:46,880 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:50:46,884 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:50:48,344 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:51:03,233 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:51:03,237 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:51:03,239 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:51:03,239 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:51:03,370 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport/football%20Real%20Madrid%20Barcelona%20Arsenal%20Liverpool%20December%202026 200
+2026-12-22 04:51:03,617 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&limit=1 200
+2026-12-22 04:51:03,706 [INFO] response: https://search.yahoo.com/search;_ylt=piwdWhXAyRz75xQcJg38MzPf;_ylu=axynHBpzvhTJ0bnLDENErxwCmPeEpnUCqiJKkqqIyTzdrs0?p=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&btf=d 200
+2026-12-22 04:51:04,147 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&source=web&tf=pd 429
+2026-12-22 04:51:04,457 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026 403
+2026-12-22 04:51:04,499 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:51:04,545 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:51:04,593 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:51:04,594 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-22 04:51:04,604 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport/football%20Real%20Madrid%20Barcelona%20Arsenal%20Liverpool%20December%202026 200
+2026-12-22 04:51:04,869 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&limit=1 200
+2026-12-22 04:51:04,953 [INFO] response: https://search.yahoo.com/search;_ylt=Qz_Kkek1SES3m9PPAlhpm6H8;_ylu=_V80eKoAPQT6UGMmVAuJ6IxBjkrdtxXlR0xschX7wjxy75M?p=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&btf=d 200
+2026-12-22 04:51:05,290 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:51:05,345 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:51:05,437 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&source=web&tf=pd 429
+2026-12-22 04:51:05,487 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:51:05,766 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026 403
+2026-12-22 04:51:05,766 [WARNING] Percobaan 2 gagal: No results found.
+2026-12-22 04:51:05,776 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport/football%20Real%20Madrid%20Barcelona%20Arsenal%20Liverpool%20December%202026 200
+2026-12-22 04:51:06,067 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&limit=1 200
+2026-12-22 04:51:06,169 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&source=web&tf=pw 429
+2026-12-22 04:51:06,439 [INFO] response: https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026 403
+2026-12-22 04:51:06,490 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:51:06,537 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:51:06,602 [INFO] response: https://search.yahoo.com/search;_ylt=sgl2U2I5igCHdLm_EOC8xB6A;_ylu=NeGs_GfKxgqh16Ygzl54y2cMY2yTSOkUBFnFN0zND-XUqIc?p=site%3Abbc.com%2Fsport%2Ffootball+Real+Madrid+Barcelona+Arsenal+Liverpool+December+2026&btf=w 200
+2026-12-22 04:51:06,988 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:51:06,989 [WARNING] Percobaan 3 gagal: No results found.
+2026-12-22 04:51:06,991 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:51:17,615 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:51:17,618 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:51:17,620 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-22 04:51:17,620 [WARNING] backend is not set. Using 'auto'
+2026-12-22 04:51:17,740 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Askysports.com/football%20Man%20Utd%20Fulham%20defender%20Antonee 200
+2026-12-22 04:51:17,755 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee&limit=1 200
+2026-12-22 04:51:17,824 [INFO] response: https://search.yahoo.com/search;_ylt=H9QjTQGVjcqkhnFiHSIftkUk;_ylu=A5ykf7Rcyg5OqbA4UoVhAmGMMJjS_6ghEB6jpWAdtJIri58?p=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee&btf=d 200
+2026-12-22 04:51:18,459 [INFO] response: https://www.mojeek.com/search?q=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee 403
+2026-12-22 04:51:18,497 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-22 04:51:18,582 [INFO] response: https://search.brave.com/search?q=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee&source=web&tf=pd 429
+2026-12-22 04:51:18,625 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:51:18,676 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:51:18,677 [WARNING] Percobaan 1 gagal: No results found.
+2026-12-22 04:51:18,687 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Askysports.com/football%20Man%20Utd%20Fulham%20defender%20Antonee 200
+2026-12-22 04:51:18,826 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee&limit=1 200
+2026-12-22 04:51:18,930 [INFO] response: https://search.brave.com/search?q=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee&source=web&tf=pd 429
+2026-12-22 04:51:19,200 [INFO] response: https://www.mojeek.com/search?q=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee 403
+2026-12-22 04:51:19,279 [INFO] response: https://search.yahoo.com/search;_ylt=iOsWZTE_Z8cTAYmKIHCbdC0t;_ylu=ccpexX1l5ZHE9nl8Hn7GxadTqI3rBN9gejjK1sr43iKOg58?p=site%3Askysports.com%2Ffootball+Man+Utd+Fulham+defender+Antonee&btf=d 200
+2026-12-22 04:51:19,721 [INFO] response: https://www.startpage.com/ 200
+2026-12-22 04:51:19,777 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-22 04:51:19,780 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:51:19,859 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 04:51:19,860 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 429
+2026-12-22 04:51:19,860 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-22 04:51:19,860 [INFO] Mencoba provider NVIDIA NIM dengan model nvidia/nemotron-3-super-120b-a12b...
+2026-12-22 04:51:19,905 [INFO] HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+2026-12-22 04:51:19,906 [WARNING] ⚠️ NVIDIA NIM / nvidia/nemotron-3-super-120b-a12b gagal: Error code: 410
+2026-12-22 04:51:19,906 [WARNING] Model nvidia/nemotron-3-super-120b-a12b ditandai mati (retired/404/410).
+2026-12-22 04:51:19,906 [INFO] Mencoba provider NVIDIA NIM dengan model meta/llama-4-maverick-17b-128e-instruct...
+2026-12-22 04:51:19,959 [INFO] HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+2026-12-22 04:51:19,959 [WARNING] ⚠️ NVIDIA NIM / meta/llama-4-maverick-17b-128e-instruct gagal: Error code: 410
+2026-12-22 04:51:19,959 [WARNING] Model meta/llama-4-maverick-17b-128e-instruct ditandai mati (retired/404/410).
+2026-12-22 04:51:19,959 [WARNING] Semua model di NVIDIA NIM sudah dicoba dan gagal.
+2026-12-22 04:51:19,960 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-22 04:51:32,609 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:51:32,610 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-22 04:51:32,614 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:51:37,612 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:51:37,618 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:51:37,620 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:51:44,225 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:51:44,230 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-22 04:51:44,230 [INFO] Validasi: 7x fetch_webpage sukses (minimum 3).
+2026-12-22 04:51:44,231 [INFO] URL yang berhasil di-fetch: {'https://www.espn.com/soccer/scoreboard', 'https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html', 'https://www.skysports.com/transfer/news/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours', 'https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598', 'https://www.cnbc.com/world-economy/'}
+2026-12-22 04:51:44,231 [WARNING] Laporan tidak valid: Tidak ada judul '## 📊 LAPORAN MENDALAM'
+2026-12-22 04:51:44,231 [WARNING] Mengulang percobaan karena output tidak valid...
+2026-12-22 04:51:44,231 [INFO] Menjalankan agent (percobaan 2/2)...
+2026-12-22 04:51:44,246 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-22 04:52:29,255 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Request timed out.
+2026-12-22 04:52:29,255 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:30,124 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:30,129 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:30,130 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:31,439 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:31,442 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:31,444 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:34,145 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:34,148 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:34,149 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:36,194 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:36,197 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:36,198 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:40,889 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:40,893 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:40,895 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:42,781 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:42,783 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:42,784 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:43,844 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:43,847 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:43,849 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:48,574 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:48,577 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:48,579 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:49,972 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:49,975 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:49,976 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:51,115 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:51,119 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:51,120 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:52,502 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:52,506 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:52,508 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:53,311 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:53,315 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:53,317 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:55,315 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:55,319 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:55,320 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:57,425 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:57,428 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:57,429 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:52:59,279 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:52:59,285 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:52:59,286 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:53:01,305 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:53:01,307 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:53:01,308 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:53:03,520 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:53:03,522 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:53:03,524 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:53:03,601 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 04:53:03,602 [WARNING] ⚠️ Gemini / gemini-3.1-flash-lite gagal: Error code: 429
+2026-12-22 04:53:03,602 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-22 04:53:03,602 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-22 04:53:03,602 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-22 04:53:18,457 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:53:18,458 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-22 04:53:18,461 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-22 04:53:19,735 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 04:53:19,736 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-22 04:53:19,737 [INFO] Validasi: 0x fetch_webpage sukses (minimum 3).
+2026-12-22 04:53:19,737 [INFO] URL yang berhasil di-fetch: {'https://www.espn.com/soccer/scoreboard', 'https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html', 'https://www.skysports.com/transfer/news/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours', 'https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598', 'https://www.cnbc.com/world-economy/'}
+2026-12-22 04:53:19,737 [WARNING] Laporan tidak valid: Terlalu pendek (0 karakter, minimal 500)
+2026-12-22 04:53:19,737 [ERROR] ❌ Laporan hari ini gagal divalidasi (Terlalu pendek (0 karakter, minimal 500)). Tidak dikirim/disimpan untuk menjaga kualitas history.
+2026-12-22 04:53:19,737 [INFO] Mengirim laporan ke Telegram...
+2026-12-22 04:53:20,875 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
