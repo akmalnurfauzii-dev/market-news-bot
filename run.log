@@ -102094,3 +102094,302 @@ b) **Olahraga Nasional**: (Data spesifik mengenai update atlet/Timnas Indonesia 
 2026-12-23 18:26:59,344 [ERROR] ❌ Bot hanya berhasil mengunjungi 1 sumber (minimal 3). Laporan tidak dikirim karena berpotensi tidak akurat.
 2026-12-23 18:26:59,344 [INFO] Mengirim laporan ke Telegram...
 2026-12-23 18:26:59,840 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
+2026-12-24 04:01:29,932 [INFO] history.json dibersihkan dari entri rusak (5 entri tersisa).
+2026-12-24 04:01:29,932 [INFO] =======================================================
+2026-12-24 04:01:29,932 [INFO] MEMULAI ANALISA PASAR & BERITA GLOBAL OTOMATIS...
+2026-12-24 04:01:29,933 [INFO] =======================================================
+2026-12-24 04:01:29,933 [INFO] Menyiapkan AI dengan fallback chain multi‑model (stabil → murah, free tier saja)...
+2026-12-24 04:01:30,387 [INFO] Provider siap: Gemini dengan 4 model
+2026-12-24 04:01:30,399 [INFO] Provider siap: NVIDIA NIM dengan 2 model
+2026-12-24 04:01:30,404 [INFO] Provider siap: Z.AI dengan 1 model
+2026-12-24 04:01:30,409 [INFO] Provider siap: OpenRouter (auto-router gratis) dengan 1 model
+2026-12-24 04:01:30,415 [INFO] Provider siap: Groq (opsional) dengan 1 model
+2026-12-24 04:01:30,428 [INFO] Menjalankan agent (percobaan 1/2)...
+2026-12-24 04:01:30,447 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-24 04:02:15,555 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Request timed out.
+2026-12-24 04:02:15,555 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-24 04:02:21,800 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-24 04:02:21,802 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 503
+2026-12-24 04:02:21,802 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:35,055 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:35,061 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:35,064 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:39,686 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:39,687 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:39,689 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:41,202 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:41,205 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:41,206 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:41,997 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:42,002 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:42,003 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:43,070 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:43,072 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:43,074 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:44,466 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:44,470 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:44,472 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:45,543 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:45,546 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:45,548 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:46,626 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:46,628 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:46,629 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:47,772 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:47,773 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:47,774 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:48,530 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:48,535 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:48,536 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:49,745 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:49,747 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:49,748 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:50,876 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:50,880 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:50,882 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:51,618 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:51,619 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:51,621 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:52,400 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:52,403 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:52,405 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:59,672 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:02:59,675 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:02:59,710 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:02:59,772 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-24 04:02:59,773 [WARNING] ⚠️ Gemini / gemini-3.1-flash-lite gagal: Error code: 429
+2026-12-24 04:02:59,773 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-24 04:02:59,773 [INFO] Mencoba provider NVIDIA NIM dengan model nvidia/nemotron-3-super-120b-a12b...
+2026-12-24 04:02:59,938 [INFO] HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+2026-12-24 04:02:59,939 [WARNING] ⚠️ NVIDIA NIM / nvidia/nemotron-3-super-120b-a12b gagal: Error code: 410
+2026-12-24 04:02:59,939 [WARNING] Model nvidia/nemotron-3-super-120b-a12b ditandai mati (retired/404/410).
+2026-12-24 04:02:59,939 [INFO] Mencoba provider NVIDIA NIM dengan model meta/llama-4-maverick-17b-128e-instruct...
+2026-12-24 04:03:00,093 [INFO] HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+2026-12-24 04:03:00,094 [WARNING] ⚠️ NVIDIA NIM / meta/llama-4-maverick-17b-128e-instruct gagal: Error code: 410
+2026-12-24 04:03:00,094 [WARNING] Model meta/llama-4-maverick-17b-128e-instruct ditandai mati (retired/404/410).
+2026-12-24 04:03:00,095 [WARNING] Semua model di NVIDIA NIM sudah dicoba dan gagal.
+2026-12-24 04:03:00,095 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-24 04:03:08,532 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:08,533 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-24 04:03:08,537 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:09,056 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:09,058 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:09,080 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:03:09,081 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:03:09,215 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20geopolitical%20and%20market%20news%20December%2023%2024%202026 429
+2026-12-24 04:03:09,456 [INFO] response: https://grokipedia.com/api/typeahead?query=global+geopolitical+and+market+news+December+23+24+2026&limit=1 200
+2026-12-24 04:03:09,673 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:03:09,897 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=0f48769a1aa7be2b1e4b3948a87a1229&bds_t=1798084989Te9664fac34f0af96e588588fa214ba0774d4e295ac5d7968146e8711c13f3e5d&bds_s=0f817723e0904c25a07aa74daf9ba00a&language=english&lui=english&abp=1&sc=&with_date=d&qadf=moderate&segment=organic&qsr=en_US&abe=0&abd=0&t=device&query=global+geopolitical+and+market+news+December+23+24+2026&cat=web&cmd=gen_page 200
+2026-12-24 04:03:14,900 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=global+geopolitical+and+market+news+December+23+24+2026) > operation timed out'))
+2026-12-24 04:03:15,107 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:03:15,254 [INFO] response: https://search.yahoo.com/search;_ylt=0QM8qTNDPgRY5-IBZ2bs-aQO;_ylu=o2HOw3dqaHwzIy7M1jpVCW745XB7g3lDkY5BLki0jDy0zLY?p=global+geopolitical+and+market+news+December+23+24+2026&btf=d 200
+2026-12-24 04:03:15,731 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:15,816 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-24 04:03:15,817 [WARNING] ⚠️ Gemini / gemini-3.1-flash-lite gagal: Error code: 429
+2026-12-24 04:03:15,817 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-24 04:03:15,817 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-24 04:03:15,817 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-24 04:03:33,626 [INFO] HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:33,627 [INFO] ✅ Berhasil pakai: Z.AI / glm-4.5-flash
+2026-12-24 04:03:33,631 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:34,415 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:34,417 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:34,418 [INFO] Validasi: 1x fetch_webpage sukses (minimum 3).
+2026-12-24 04:03:34,418 [INFO] URL yang berhasil di-fetch: set()
+2026-12-24 04:03:34,418 [WARNING] Laporan tidak valid: Tidak ada judul '## 📊 LAPORAN MENDALAM'
+2026-12-24 04:03:34,418 [WARNING] Mengulang percobaan karena output tidak valid...
+2026-12-24 04:03:34,419 [INFO] Menjalankan agent (percobaan 2/2)...
+2026-12-24 04:03:34,433 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:36,010 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:36,011 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:36,012 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:39,998 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:40,000 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:40,001 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:42,521 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:42,522 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:42,524 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:47,636 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:47,639 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:47,640 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:52,019 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:52,021 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:52,023 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:53,866 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:53,867 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:53,869 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:55,379 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:55,384 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:55,385 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:56,691 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:56,692 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:56,693 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:03:58,709 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:03:58,712 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:03:58,713 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:04:00,136 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:04:00,139 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:04:00,140 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:04:01,073 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:04:01,074 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:04:01,075 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:04:01,858 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:04:01,862 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:04:01,863 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:04:02,746 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:04:02,748 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:04:02,749 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:04:04,068 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:04:04,069 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:04:04,071 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:04:04,841 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:04:04,842 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:04:04,844 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:04:04,912 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-24 04:04:04,913 [WARNING] ⚠️ Gemini / gemini-3.1-flash-lite gagal: Error code: 429
+2026-12-24 04:04:04,913 [WARNING] Rate limit tercapai, pindah ke provider berikutnya.
+2026-12-24 04:04:04,913 [INFO] Provider NVIDIA NIM semua model mati, skip.
+2026-12-24 04:04:04,913 [INFO] Mencoba provider Z.AI dengan model glm-4.5-flash...
+2026-12-24 04:04:50,081 [WARNING] ⚠️ Z.AI / glm-4.5-flash gagal: Request timed out.
+2026-12-24 04:04:50,081 [WARNING] Semua model di Z.AI sudah dicoba dan gagal.
+2026-12-24 04:04:50,081 [INFO] Mencoba provider OpenRouter (auto-router gratis) dengan model openrouter/free...
+2026-12-24 04:04:53,156 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:04:57,104 [INFO] ✅ Berhasil pakai: OpenRouter (auto-router gratis) / openrouter/free
+2026-12-24 04:04:57,107 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:04:57,107 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:04:57,324 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=geopolitics%20international%20markets%20cryptocurrency%20stocks%20December%202026 200
+2026-12-24 04:04:57,419 [INFO] response: https://grokipedia.com/api/typeahead?query=geopolitics+international+markets+cryptocurrency+stocks+December+2026&limit=1 200
+2026-12-24 04:04:57,584 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:04:57,750 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:02,751 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=geopolitics+international+markets+cryptocurrency+stocks+December+2026) > operation timed out'))
+2026-12-24 04:05:02,937 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:03,090 [INFO] response: https://search.yahoo.com/search;_ylt=GlynVIph6IKShzLEHWibPlsw;_ylu=a4MuJlOlyEPH1a7pkvaM1VucyvRq7dJ5mla3c9s99r7lVA0?p=geopolitics+international+markets+cryptocurrency+stocks+December+2026&btf=d 200
+2026-12-24 04:05:03,585 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:05:04,731 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:05:04,732 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:05:04,736 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:04,737 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:04,940 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20geopolitics%20markets%20December%202026 200
+2026-12-24 04:05:04,966 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+geopolitics+markets+December+2026&limit=1 200
+2026-12-24 04:05:09,968 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026) > operation timed out'))
+2026-12-24 04:05:10,073 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026&source=web&tf=pd 429
+2026-12-24 04:05:10,130 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:10,401 [INFO] response: https://search.yahoo.com/search;_ylt=_vjmGXME-zIOQPaev7frtgJc;_ylu=Dun_LhQ6zqR9eaK9BQFPMWYbCEO6v-2c9P4DnSNI_lr2bak?p=site%3Acnbc.com+global+geopolitics+markets+December+2026&btf=d 200
+2026-12-24 04:05:10,910 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:10,999 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:11,000 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026) > operation timed out
+2026-12-24 04:05:11,056 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20geopolitics%20markets%20December%202026 429
+2026-12-24 04:05:11,202 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+geopolitics+markets+December+2026&limit=1 200
+2026-12-24 04:05:11,412 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:11,592 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:11,674 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:11,947 [INFO] response: https://search.yahoo.com/search;_ylt=L55EvUMqJh_Fu28Sx5WKb8Ra;_ylu=zSrZCvSZCT4mj-r5wuabFj4Z9n16d65vFrwDtTzy6tK7QIc?p=site%3Acnbc.com+global+geopolitics+markets+December+2026&btf=d 200
+2026-12-24 04:05:12,268 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026&source=web&tf=pd 429
+2026-12-24 04:05:17,272 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026) > operation timed out'))
+2026-12-24 04:05:17,272 [WARNING] Percobaan 2 gagal: error sending request for url (https://www.mojeek.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026) > operation timed out
+2026-12-24 04:05:17,327 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20global%20geopolitics%20markets%20December%202026 429
+2026-12-24 04:05:17,493 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+global+geopolitics+markets+December+2026&limit=1 200
+2026-12-24 04:05:17,571 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026&source=web&tf=pw 429
+2026-12-24 04:05:22,599 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026) > operation timed out'))
+2026-12-24 04:05:22,755 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:22,871 [INFO] response: https://search.yahoo.com/search;_ylt=4EnB4C4yu06EnbM6TDbABdYf;_ylu=9bEB_a4x_nS-TcxL4ulSJj0GOjwgvrvPmMSY5jd_7YroqE4?p=site%3Acnbc.com+global+geopolitics+markets+December+2026&btf=w 200
+2026-12-24 04:05:23,500 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:23,583 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:23,584 [WARNING] Percobaan 3 gagal: error sending request for url (https://www.mojeek.com/search?q=site%3Acnbc.com+global+geopolitics+markets+December+2026) > operation timed out
+2026-12-24 04:05:23,585 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:23,585 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:23,780 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20football%20results%20December%202026 200
+2026-12-24 04:05:23,826 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+football+results+December+2026&limit=1 200
+2026-12-24 04:05:24,060 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:24,461 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport+football+results+December+2026&source=web&tf=pd 200
+2026-12-24 04:05:24,471 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:24,471 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:24,659 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Atechcrunch.com%20AI%20technology%20news%20December%202026 200
+2026-12-24 04:05:24,770 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Atechcrunch.com+AI+technology+news+December+2026&limit=1 200
+2026-12-24 04:05:24,960 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:25,051 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:25,305 [INFO] response: https://search.brave.com/search?q=site%3Atechcrunch.com+AI+technology+news+December+2026&source=web&tf=pd 200
+2026-12-24 04:05:25,310 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:25,310 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:25,519 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbcindonesia.com%20IHSG%20kurs%20rupiah%20Desember%202026 200
+2026-12-24 04:05:25,545 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbcindonesia.com+IHSG+kurs+rupiah+Desember+2026&limit=1 200
+2026-12-24 04:05:25,813 [INFO] response: https://search.yahoo.com/search;_ylt=OQ0joP8xCTjDTa-zbKkE1GJQ;_ylu=0EbX52BJhHgz0_PE9Ilb-7q5UN2snaB8HCNDvvrZ9EnFRWs?p=site%3Acnbcindonesia.com+IHSG+kurs+rupiah+Desember+2026&btf=d 200
+2026-12-24 04:05:26,470 [INFO] response: https://search.brave.com/search?q=site%3Acnbcindonesia.com+IHSG+kurs+rupiah+Desember+2026&source=web&tf=pd 200
+2026-12-24 04:05:26,478 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:26,478 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:26,533 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Adetik.com%20berita%20viral%20trending%20Desember%202026 429
+2026-12-24 04:05:26,851 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Adetik.com+berita+viral+trending+Desember+2026&limit=1 200
+2026-12-24 04:05:27,122 [INFO] response: https://search.yahoo.com/search;_ylt=DHpKDsW_kefPJX8F9CYCq7ki;_ylu=1390QeisBTWsGSyHJD3UBGMARjovkIkSSiQl3uw6QyJISXQ?p=site%3Adetik.com+berita+viral+trending+Desember+2026&btf=d 200
+2026-12-24 04:05:32,420 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=site%3Adetik.com+berita+viral+trending+Desember+2026) > operation timed out'))
+2026-12-24 04:05:32,598 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:32,603 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:32,683 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:32,748 [INFO] response: https://search.brave.com/search?q=site%3Adetik.com+berita+viral+trending+Desember+2026&source=web&tf=pd 429
+2026-12-24 04:05:32,775 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=site%3Adetik.com+berita+viral+trending+Desember+2026) > operation timed out
+2026-12-24 04:05:32,832 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Adetik.com%20berita%20viral%20trending%20Desember%202026 429
+2026-12-24 04:05:32,970 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Adetik.com+berita+viral+trending+Desember+2026&limit=1 200
+2026-12-24 04:05:33,144 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:33,440 [INFO] response: https://search.yahoo.com/search;_ylt=PXjO_UMgdWVyP6EutphGu1mF;_ylu=V2WgULpP__YmDbrOy2GA51P28NM-5VlZfvOckfug9qpQeFk?p=site%3Adetik.com+berita+viral+trending+Desember+2026&btf=d 200
+2026-12-24 04:05:33,869 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:33,956 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:34,367 [INFO] response: https://search.brave.com/search?q=site%3Adetik.com+berita+viral+trending+Desember+2026&source=web&tf=pd 200
+2026-12-24 04:05:34,377 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:05:38,706 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:05:38,708 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:05:38,712 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:38,713 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:38,887 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20market%20news%20December%202026 200
+2026-12-24 04:05:38,930 [INFO] response: https://grokipedia.com/api/typeahead?query=global+market+news+December+2026&limit=1 200
+2026-12-24 04:05:39,138 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:44,139 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=global+market+news+December+2026) > operation timed out'))
+2026-12-24 04:05:44,410 [INFO] response: https://search.yahoo.com/search;_ylt=IDx4fmbRS7HUTOnSU_u3PS-I;_ylu=aKJtLootI1KUXvZ8ppugdKd2AVWK-DwHLw3iKbukoCgoydw?p=global+market+news+December+2026&btf=d 200
+2026-12-24 04:05:44,614 [INFO] response: https://search.brave.com/search?q=global+market+news+December+2026&source=web&tf=pd 200
+2026-12-24 04:05:44,884 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:44,884 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:44,939 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20December%202026 429
+2026-12-24 04:05:45,106 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+December+2026&limit=1 200
+2026-12-24 04:05:45,376 [INFO] response: https://search.yahoo.com/search;_ylt=IHctkVkTtVZ0FNWh2fus3k-w;_ylu=o6YP2J29NN32Z3VdDTITwvt5L6yTKMkd255_e13C7yrqZ2o?p=sports+news+December+2026&btf=d 200
+2026-12-24 04:05:45,929 [INFO] response: https://search.brave.com/search?q=sports+news+December+2026&source=web&tf=pd 429
+2026-12-24 04:05:46,154 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:46,239 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:51,240 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=sports+news+December+2026) > operation timed out'))
+2026-12-24 04:05:51,415 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:51,454 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=sports+news+December+2026) > operation timed out
+2026-12-24 04:05:51,508 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20December%202026 429
+2026-12-24 04:05:51,615 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+December+2026&limit=1 200
+2026-12-24 04:05:56,616 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=sports+news+December+2026) > operation timed out'))
+2026-12-24 04:05:56,777 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:57,293 [INFO] response: https://search.brave.com/search?q=sports+news+December+2026&source=web&tf=pd 200
+2026-12-24 04:05:57,303 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:57,303 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:57,520 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=technology%20news%20December%202026 200
+2026-12-24 04:05:57,537 [INFO] response: https://grokipedia.com/api/typeahead?query=technology+news+December+2026&limit=1 200
+2026-12-24 04:05:57,594 [INFO] response: https://search.brave.com/search?q=technology+news+December+2026&source=web&tf=pd 429
+2026-12-24 04:05:57,788 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:05:57,961 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:05:58,142 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:05:58,408 [INFO] response: https://search.yahoo.com/search;_ylt=hA24XWr6ecjgYo0aNnWdlVCq;_ylu=zPyBhY2tzB2g3D9vPfmWwpYg9quHhvA-biFRzJDH-8yQ9lU?p=technology+news+December+2026&btf=d 200
+2026-12-24 04:05:58,855 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:05:58,855 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:05:59,038 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20ekonomi%20indonesia%20Desember%202026 200
+2026-12-24 04:05:59,295 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+ekonomi+indonesia+Desember+2026&limit=1 200
+2026-12-24 04:05:59,566 [INFO] response: https://search.yahoo.com/search;_ylt=neJC8a6cP0NM_wvJ8BMUAfvg;_ylu=Bhm71ARLv8rgV6taZrDMwpTCFINPAbfnK8DESYQ8aTIQ-9w?p=berita+ekonomi+indonesia+Desember+2026&btf=d 200
+2026-12-24 04:06:00,015 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-24 04:06:00,015 [WARNING] backend is not set. Using 'auto'
+2026-12-24 04:06:00,245 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+indonesia+Desember+2026&limit=1 200
+2026-12-24 04:06:00,303 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20indonesia%20Desember%202026 200
+2026-12-24 04:06:00,458 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-24 04:06:00,666 [INFO] response: https://www.startpage.com/ 200
+2026-12-24 04:06:00,751 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-24 04:06:00,857 [INFO] response: https://search.brave.com/search?q=berita+viral+indonesia+Desember+2026&source=web&tf=pd 429
+2026-12-24 04:06:05,881 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=berita+viral+indonesia+Desember+2026) > operation timed out'))
+2026-12-24 04:06:06,219 [INFO] response: https://search.yahoo.com/search;_ylt=2XWD4FoeFmgzGHYA0JV116Yr;_ylu=XOJIhpOKU8GUtByGoddY0SnXGxxxGagiEkRomZL2fNqp9i8?p=berita+viral+indonesia+Desember+2026&btf=d 200
+2026-12-24 04:06:06,789 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-24 04:06:07,911 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 04:06:07,915 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-24 04:06:07,916 [INFO] Validasi: 0x fetch_webpage sukses (minimum 3).
+2026-12-24 04:06:07,916 [INFO] URL yang berhasil di-fetch: set()
+2026-12-24 04:06:07,916 [WARNING] Laporan tidak valid: Terlalu pendek (483 karakter, minimal 500)
+2026-12-24 04:06:07,916 [ERROR] ❌ Laporan hari ini gagal divalidasi (Terlalu pendek (483 karakter, minimal 500)). Tidak dikirim/disimpan untuk menjaga kualitas history.
+2026-12-24 04:06:07,916 [INFO] Mengirim laporan ke Telegram...
+2026-12-24 04:06:09,064 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
