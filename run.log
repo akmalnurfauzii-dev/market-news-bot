@@ -104280,3 +104280,279 @@ b) **Olahraga Nasional**: (Data spesifik mengenai update atlet/Timnas Indonesia 
 2026-12-26 03:54:36,972 [ERROR] ❌ Laporan hari ini gagal divalidasi (Terlalu pendek (272 karakter, minimal 500)). Tidak dikirim/disimpan untuk menjaga kualitas history.
 2026-12-26 03:54:36,972 [INFO] Mengirim laporan ke Telegram...
 2026-12-26 03:54:37,951 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
+2026-12-26 17:05:56,749 [INFO] history.json dibersihkan dari entri rusak (5 entri tersisa).
+2026-12-26 17:05:56,749 [INFO] =======================================================
+2026-12-26 17:05:56,750 [INFO] MEMULAI ANALISA PASAR & BERITA GLOBAL OTOMATIS...
+2026-12-26 17:05:56,750 [INFO] =======================================================
+2026-12-26 17:05:56,750 [INFO] Menyiapkan AI dengan fallback chain multi‑model (stabil → murah, free tier saja)...
+2026-12-26 17:05:57,271 [INFO] Provider siap: Gemini dengan 4 model
+2026-12-26 17:05:57,282 [INFO] Provider siap: NVIDIA NIM dengan 2 model
+2026-12-26 17:05:57,287 [INFO] Provider siap: Z.AI dengan 1 model
+2026-12-26 17:05:57,293 [INFO] Provider siap: OpenRouter (auto-router gratis) dengan 1 model
+2026-12-26 17:05:57,298 [INFO] Provider siap: Groq (opsional) dengan 1 model
+2026-12-26 17:05:57,313 [INFO] Menjalankan agent (percobaan 1/2)...
+2026-12-26 17:05:57,334 [INFO] Mencoba provider Gemini dengan model gemini-3.6-flash...
+2026-12-26 17:06:42,399 [WARNING] ⚠️ Gemini / gemini-3.6-flash gagal: Request timed out.
+2026-12-26 17:06:42,399 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-26 17:06:57,021 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:06:57,025 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-26 17:06:57,069 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:06:57,069 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:06:57,267 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbc.com%20OR%20site%3Abbc.com%20global%20markets%20stock%20market%20crypto%20December%202026 200
+2026-12-26 17:06:57,425 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbc.com+OR+site%3Abbc.com+global+markets+stock+market+crypto+December+2026&limit=1 200
+2026-12-26 17:06:57,819 [INFO] Error in engine mojeek: DDGSException("RequestError: RequestError('error sending request for url (https://www.mojeek.com/search?q=site%3Acnbc.com+OR+site%3Abbc.com+global+markets+stock+market+crypto+December+2026) > Connection reset by peer (os error 104)')")
+2026-12-26 17:06:57,921 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:06:57,986 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:06:58,125 [INFO] response: https://search.yahoo.com/search;_ylt=p-o2OjdN4tWRJcqPuCiU3Tka;_ylu=5L7qxrrkFBWo-cwziwTE-znt1vAX1bNcyENEYpj3EYVVbRo?p=site%3Acnbc.com+OR+site%3Abbc.com+global+markets+stock+market+crypto+December+2026&btf=d 200
+2026-12-26 17:06:58,609 [INFO] response: https://search.brave.com/search?q=site%3Acnbc.com+OR+site%3Abbc.com+global+markets+stock+market+crypto+December+2026&source=web&tf=pd 429
+2026-12-26 17:06:58,613 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-26 17:07:26,252 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:07:26,259 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-26 17:07:26,632 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-26 17:07:41,839 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:07:41,845 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.5-flash
+2026-12-26 17:07:41,847 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:07:41,847 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:07:41,857 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20OR%20site%3Askysports.com%20Premier%20League%20scores%20transfers%20December%202026 429
+2026-12-26 17:07:42,127 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+OR+site%3Askysports.com+Premier+League+scores+transfers+December+2026&limit=1 200
+2026-12-26 17:07:47,128 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport+OR+site%3Askysports.com+Premier+League+scores+transfers+December+2026) > operation timed out'))
+2026-12-26 17:07:47,203 [INFO] response: https://search.yahoo.com/search;_ylt=Fm9s4o4K-vzK5lgYH5_cKPcR;_ylu=c_Jtn3BXyzgusFXB9u-sA9ZbIkCqj7tm52hQA2QUG3Ocys8?p=site%3Abbc.com%2Fsport+OR+site%3Askysports.com+Premier+League+scores+transfers+December+2026&btf=d 200
+2026-12-26 17:07:47,207 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport+OR+site%3Askysports.com+Premier+League+scores+transfers+December+2026&source=web&tf=pd 429
+2026-12-26 17:07:47,729 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:07:47,779 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:07:47,837 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:07:47,838 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=site%3Abbc.com%2Fsport+OR+site%3Askysports.com+Premier+League+scores+transfers+December+2026) > operation timed out
+2026-12-26 17:07:47,957 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20OR%20site%3Askysports.com%20Premier%20League%20scores%20transfers%20December%202026 200
+2026-12-26 17:07:48,088 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+OR+site%3Askysports.com+Premier+League+scores+transfers+December+2026&limit=1 200
+2026-12-26 17:07:48,610 [INFO] response: https://search.brave.com/search?q=site%3Abbc.com%2Fsport+OR+site%3Askysports.com+Premier+League+scores+transfers+December+2026&source=web&tf=pd 200
+2026-12-26 17:07:48,618 [INFO] Mencoba provider Gemini dengan model gemini-3.5-flash...
+2026-12-26 17:07:53,564 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-26 17:07:53,565 [WARNING] ⚠️ Gemini / gemini-3.5-flash gagal: Error code: 503
+2026-12-26 17:07:53,565 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:05,309 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:05,313 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:05,315 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:08:05,315 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:08:05,327 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20latest%20December%2025%2026%202026 429
+2026-12-26 17:08:05,546 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+latest+December+25+26+2026&limit=1 200
+2026-12-26 17:08:05,591 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:08:05,641 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:08:05,700 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:08:05,833 [INFO] response: https://search.brave.com/search?q=sports+news+latest+December+25+26+2026&source=web&tf=pd 429
+2026-12-26 17:08:05,937 [INFO] response: https://search.yahoo.com/search;_ylt=gFDwuLdpoXY00W30ldveGb5U;_ylu=9DeIgo0opN57wUUKVm2O3BpDaFIFtQ3KHPh_g0geywQYxAs?p=sports+news+latest+December+25+26+2026&btf=d 200
+2026-12-26 17:08:06,522 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:12,454 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:12,459 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:12,460 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:15,801 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:15,804 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:15,806 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:08:15,806 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:08:15,815 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Abbc.com/sport%20football%20news%20December%202026 429
+2026-12-26 17:08:15,971 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Abbc.com%2Fsport+football+news+December+2026&limit=1 200
+2026-12-26 17:08:16,178 [INFO] response: https://search.yahoo.com/search;_ylt=SX_0OTQL9ItD76shoy56RbVj;_ylu=AX2GLEHN7siDp5C7SJeDKBG0jXmyVJAr4YNLwAmEXXh8JpA?p=site%3Abbc.com%2Fsport+football+news+December+2026&btf=d 200
+2026-12-26 17:08:16,718 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:20,155 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:20,158 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:20,160 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:08:20,160 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:08:20,168 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Atechcrunch.com%20OR%20site%3Atheverge.com%20AI%20technology%20news%20December%202026 429
+2026-12-26 17:08:20,997 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Atechcrunch.com+OR+site%3Atheverge.com+AI+technology+news+December+2026&limit=1 200
+2026-12-26 17:08:21,091 [INFO] response: https://search.brave.com/search?q=site%3Atechcrunch.com+OR+site%3Atheverge.com+AI+technology+news+December+2026&source=web&tf=pd 429
+2026-12-26 17:08:21,203 [INFO] response: https://search.yahoo.com/search;_ylt=VY1T594llr-6xAZFvJA3ZwyL;_ylu=1RvrYmpIirRi1cMcCTNTF30yPLEUoMm8A7iSYb3d7NjMHn0?p=site%3Atechcrunch.com+OR+site%3Atheverge.com+AI+technology+news+December+2026&btf=d 200
+2026-12-26 17:08:26,580 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=site%3Atechcrunch.com+OR+site%3Atheverge.com+AI+technology+news+December+2026) > operation timed out'))
+2026-12-26 17:08:26,663 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:08:26,729 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:08:26,733 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:30,779 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:30,782 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:30,784 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:08:30,784 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:08:30,794 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbcindonesia.com%20OR%20site%3Akompas.com%20IHSG%20kurs%20rupiah%20hari%20ini%20December%202026 429
+2026-12-26 17:08:31,051 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026&limit=1 200
+2026-12-26 17:08:31,134 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:08:31,300 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=72b262b2ec50c888b2053d217c5dc698&bds_t=1798304911Tbdad277bc18089ac45751e292d699b3c99ddaa6663fe2d63fc6fc1d305b2e142&bds_s=8733bd92fa83430ba94092f3f6b5f213&abd=0&t=device&abe=0&language=english&abp=1&qsr=en_US&qadf=moderate&with_date=d&lui=english&sc=&segment=organic&query=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026&cat=web&cmd=gen_page 200
+2026-12-26 17:08:31,357 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:08:31,440 [INFO] response: https://search.brave.com/search?q=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026&source=web&tf=pd 429
+2026-12-26 17:08:36,441 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026) > operation timed out'))
+2026-12-26 17:08:36,508 [INFO] response: https://search.yahoo.com/search;_ylt=DT-_3BCnt6GIMV9ce8xjid0d;_ylu=pUj6eIY-AfzI9HwAzkkjB3uhDaqShNLjDJKfMHUeFX9_6A8?p=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026&btf=d 200
+2026-12-26 17:08:36,919 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026) > operation timed out
+2026-12-26 17:08:37,029 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Acnbcindonesia.com%20OR%20site%3Akompas.com%20IHSG%20kurs%20rupiah%20hari%20ini%20December%202026 200
+2026-12-26 17:08:37,143 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026&limit=1 200
+2026-12-26 17:08:37,221 [INFO] response: https://search.yahoo.com/search;_ylt=-tRDVpozQKoxJSGCM1EyosVl;_ylu=R4GELu03-4yqWRvJhWBjSAyIuVTANzw_xxUEaDBIWTcpwbM?p=site%3Acnbcindonesia.com+OR+site%3Akompas.com+IHSG+kurs+rupiah+hari+ini+December+2026&btf=d 200
+2026-12-26 17:08:37,564 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:42,053 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:42,058 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:42,092 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:44,872 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:44,876 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:44,878 [INFO] Validasi: 1x fetch_webpage sukses (minimum 3).
+2026-12-26 17:08:44,879 [INFO] URL yang berhasil di-fetch: {'https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html'}
+2026-12-26 17:08:44,879 [WARNING] Laporan tidak valid: Terlalu pendek (24 karakter, minimal 500)
+2026-12-26 17:08:44,879 [WARNING] Mengulang percobaan karena output tidak valid...
+2026-12-26 17:08:44,879 [INFO] Menjalankan agent (percobaan 2/2)...
+2026-12-26 17:08:44,894 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:46,268 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:46,271 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:46,273 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:08:54,330 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:08:54,334 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:08:54,339 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:08:54,339 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:08:54,348 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20geopolitics%20crypto%20market%20impact%20December%202026%20site%3Acnbc.com 429
+2026-12-26 17:08:54,528 [INFO] response: https://grokipedia.com/api/typeahead?query=global+geopolitics+crypto+market+impact+December+2026+site%3Acnbc.com&limit=1 200
+2026-12-26 17:08:54,619 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:08:54,670 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:08:59,672 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=global+geopolitics+crypto+market+impact+December+2026+site%3Acnbc.com) > operation timed out'))
+2026-12-26 17:08:59,742 [INFO] response: https://search.yahoo.com/search;_ylt=kLwu3r5Dj3fFHGVytRrJB_2n;_ylu=9Iil1-psBanFl2eWDc0w2PH2BkbUhhpUhRA89BOpQIU9i9o?p=global+geopolitics+crypto+market+impact+December+2026+site%3Acnbc.com&btf=d 200
+2026-12-26 17:09:00,150 [INFO] response: https://search.brave.com/search?q=global+geopolitics+crypto+market+impact+December+2026+site%3Acnbc.com&source=web&tf=pd 200
+2026-12-26 17:09:00,156 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:09:00,156 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:09:00,165 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20results%20December%2025%2026%202026%20site%3Abbc.com/sport 429
+2026-12-26 17:09:00,393 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&limit=1 200
+2026-12-26 17:09:00,448 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:05,450 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport) > operation timed out'))
+2026-12-26 17:09:05,524 [INFO] response: https://search.yahoo.com/search;_ylt=P5iJed8G4VceIWCXVMovpTFb;_ylu=2CRd42GpvE_tt7hzeERRm94RwTVUPKANpZQEXMP7p09NIe4?p=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&btf=d 200
+2026-12-26 17:09:05,539 [INFO] response: https://search.brave.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&source=web&tf=pd 429
+2026-12-26 17:09:06,012 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:06,065 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:06,065 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport) > operation timed out
+2026-12-26 17:09:06,075 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20results%20December%2025%2026%202026%20site%3Abbc.com/sport 429
+2026-12-26 17:09:06,297 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&limit=1 200
+2026-12-26 17:09:07,676 [INFO] Error in engine mojeek: DDGSException("RequestError: RequestError('error sending request for url (https://www.mojeek.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport) > Connection reset by peer (os error 104)')")
+2026-12-26 17:09:07,799 [INFO] response: https://search.yahoo.com/search;_ylt=9gXfP5HIzloNgRmiEILw4ohw;_ylu=qIAGwTyczDljuLgawKnZnNVhkskeZYknhcSykJsC37Ub-rQ?p=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&btf=d 200
+2026-12-26 17:09:08,127 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:08,182 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:08,255 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:08,410 [INFO] response: https://search.brave.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&source=web&tf=pd 429
+2026-12-26 17:09:08,411 [WARNING] Percobaan 2 gagal: RequestError: RequestError('error sending request for url (https://www.mojeek.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport) > Connection reset by peer (os error 104)')
+2026-12-26 17:09:08,421 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20results%20December%2025%2026%202026%20site%3Abbc.com/sport 429
+2026-12-26 17:09:08,598 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&limit=1 200
+2026-12-26 17:09:08,697 [INFO] response: https://search.brave.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&source=web&tf=pw 429
+2026-12-26 17:09:08,772 [INFO] response: https://search.yahoo.com/search;_ylt=Ef9Qj6uaUEMF7h6_xOHHEHuY;_ylu=g6hfYFWXdhMV6WyagtUsHBiRjP3xLq-S6KMcizo6nPfj2QM?p=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport&btf=w 200
+2026-12-26 17:09:09,193 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:09,243 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:14,245 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport) > operation timed out'))
+2026-12-26 17:09:14,291 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:14,292 [WARNING] Percobaan 3 gagal: error sending request for url (https://www.mojeek.com/search?q=sports+news+results+December+25+26+2026+site%3Abbc.com%2Fsport) > operation timed out
+2026-12-26 17:09:14,292 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:09:14,292 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:09:14,302 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=latest%20AI%20technology%20news%20December%202026%20site%3Atechcrunch.com 429
+2026-12-26 17:09:14,435 [INFO] response: https://grokipedia.com/api/typeahead?query=latest+AI+technology+news+December+2026+site%3Atechcrunch.com&limit=1 200
+2026-12-26 17:09:14,472 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:14,567 [INFO] response: https://search.brave.com/search?q=latest+AI+technology+news+December+2026+site%3Atechcrunch.com&source=web&tf=pd 429
+2026-12-26 17:09:19,568 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=latest+AI+technology+news+December+2026+site%3Atechcrunch.com) > operation timed out'))
+2026-12-26 17:09:19,612 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:19,667 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:19,674 [INFO] response: https://search.yahoo.com/search;_ylt=vc7e_W-bMmnTzBXzaJV4ISvO;_ylu=jpGk4Z7WoKHFOeQ6HNm06bcGpDs6oj-I6eZO_NhZGLbyquQ?p=latest+AI+technology+news+December+2026+site%3Atechcrunch.com&btf=d 200
+2026-12-26 17:09:19,986 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=latest+AI+technology+news+December+2026+site%3Atechcrunch.com) > operation timed out
+2026-12-26 17:09:19,995 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=latest%20AI%20technology%20news%20December%202026%20site%3Atechcrunch.com 429
+2026-12-26 17:09:20,173 [INFO] response: https://grokipedia.com/api/typeahead?query=latest+AI+technology+news+December+2026+site%3Atechcrunch.com&limit=1 200
+2026-12-26 17:09:25,175 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=latest+AI+technology+news+December+2026+site%3Atechcrunch.com) > operation timed out'))
+2026-12-26 17:09:25,233 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:25,286 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:25,495 [INFO] response: https://search.brave.com/search?q=latest+AI+technology+news+December+2026+site%3Atechcrunch.com&source=web&tf=pd 200
+2026-12-26 17:09:25,571 [INFO] response: https://search.yahoo.com/search;_ylt=Qozt75VGu_7nAWXmAFZBGwRl;_ylu=UW3EvLusRVCKkh277ek5SKPPVk-TenSvD6y_f-ZkKdbZtOg?p=latest+AI+technology+news+December+2026+site%3Atechcrunch.com&btf=d 200
+2026-12-26 17:09:26,088 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:26,089 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:09:26,089 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:09:26,239 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=IHSG%20hari%20ini%2026%20Desember%202026%20kurs%20rupiah%20terkini 200
+2026-12-26 17:09:26,392 [INFO] response: https://grokipedia.com/api/typeahead?query=IHSG+hari+ini+26+Desember+2026+kurs+rupiah+terkini&limit=1 200
+2026-12-26 17:09:26,442 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:26,495 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:26,552 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:26,641 [INFO] response: https://search.yahoo.com/search;_ylt=ACt0DQbBs7QFBU4QizVLi1Hv;_ylu=SvAyuN687_NhPLVEjTh3QgfsgBrFVszOyP_1Ak6ZUr1VsK0?p=IHSG+hari+ini+26+Desember+2026+kurs+rupiah+terkini&btf=d 200
+2026-12-26 17:09:27,148 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:09:27,148 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:09:27,254 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20Indonesia%20trending%2025%2026%20Desember%202026 200
+2026-12-26 17:09:27,326 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+Indonesia+trending+25+26+Desember+2026&limit=1 200
+2026-12-26 17:09:27,427 [INFO] response: https://search.brave.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026&source=web&tf=pd 429
+2026-12-26 17:09:32,431 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026) > operation timed out'))
+2026-12-26 17:09:32,482 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:32,506 [INFO] response: https://search.yahoo.com/search;_ylt=-ffhGYXgQtOog5jbTs3KKB4i;_ylu=M0j49C4riHNrsTnPqM9qt3geBE08pDHmOtrBpWtKVpmuYKk?p=berita+viral+Indonesia+trending+25+26+Desember+2026&btf=d 200
+2026-12-26 17:09:32,534 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:33,104 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:33,105 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026) > operation timed out
+2026-12-26 17:09:33,225 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20Indonesia%20trending%2025%2026%20Desember%202026 200
+2026-12-26 17:09:33,259 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+Indonesia+trending+25+26+Desember+2026&limit=1 200
+2026-12-26 17:09:33,339 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:33,383 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:33,449 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:33,536 [INFO] response: https://search.brave.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026&source=web&tf=pd 429
+2026-12-26 17:09:33,608 [INFO] response: https://search.yahoo.com/search;_ylt=oyEmrImRXfigknqUKkWbjO59;_ylu=6brhxvQCdSI4g7unv5Tt5S9ZRXxPhb_W2vQDiXffguKOiYU?p=berita+viral+Indonesia+trending+25+26+Desember+2026&btf=d 200
+2026-12-26 17:09:38,960 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026) > operation timed out'))
+2026-12-26 17:09:38,961 [WARNING] Percobaan 2 gagal: error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026) > operation timed out
+2026-12-26 17:09:38,970 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20Indonesia%20trending%2025%2026%20Desember%202026 200
+2026-12-26 17:09:39,166 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+Indonesia+trending+25+26+Desember+2026&limit=1 200
+2026-12-26 17:09:44,167 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026) > operation timed out'))
+2026-12-26 17:09:44,210 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:44,290 [INFO] response: https://search.yahoo.com/search;_ylt=oUOJWb9tijAcF8oDzzJbydPN;_ylu=6JV0e_TkFt5cMeTN2LDeWGshUH4jlU3H0MEWUWprLqCRLtc?p=berita+viral+Indonesia+trending+25+26+Desember+2026&btf=w 200
+2026-12-26 17:09:45,036 [INFO] response: https://search.brave.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026&source=web&tf=pw 429
+2026-12-26 17:09:45,108 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:45,162 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:45,163 [WARNING] Percobaan 3 gagal: error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+trending+25+26+Desember+2026) > operation timed out
+2026-12-26 17:09:45,164 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:09:46,109 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:09:46,114 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:09:46,115 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:09:47,037 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:09:47,040 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:09:47,045 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:09:47,045 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:09:47,054 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=global%20economic%20news%20December%202026 429
+2026-12-26 17:09:47,263 [INFO] response: https://grokipedia.com/api/typeahead?query=global+economic+news+December+2026&limit=1 200
+2026-12-26 17:09:52,264 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=global+economic+news+December+2026) > operation timed out'))
+2026-12-26 17:09:52,309 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:52,344 [INFO] response: https://search.yahoo.com/search;_ylt=TkGdB7n3p2PxJfdD_WEjAKFe;_ylu=hRqsW3IjZUJEuElDoJ7Vjj7Tlc24Zka0sEnDjgEb_PGY3eY?p=global+economic+news+December+2026&btf=d 200
+2026-12-26 17:09:52,365 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:09:52,817 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:09:52,817 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:09:52,825 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=sports%20news%20latest%20December%2025%202026 429
+2026-12-26 17:09:52,943 [INFO] response: https://grokipedia.com/api/typeahead?query=sports+news+latest+December+25+2026&limit=1 200
+2026-12-26 17:09:52,991 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:09:53,121 [INFO] response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Microsoft+Azure&be=72b262b2ec50c888b2053d217c5dc698&bds_t=1798304993T1be3af46f14f60d369c53f5639dbe99a89933452e2c3222f053d5d41f53d9a2b&bds_s=afc0259f01a544c5b35c6f3728320457&sc=&abe=0&language=english&qsr=en_US&qadf=moderate&segment=organic&with_date=d&lui=english&abp=1&t=device&abd=0&query=sports+news+latest+December+25+2026&cat=web&cmd=gen_page 200
+2026-12-26 17:09:58,126 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=sports+news+latest+December+25+2026) > operation timed out'))
+2026-12-26 17:09:58,189 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:09:58,200 [INFO] response: https://search.yahoo.com/search;_ylt=LdVyJvBTjRWVwzsRBMSWu9hJ;_ylu=mpxgAKC3wKfvdfYg6eIt-Ad45luvYERsyA311inCWkKRu64?p=sports+news+latest+December+25+2026&btf=d 200
+2026-12-26 17:09:58,725 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:09:58,725 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:09:58,738 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=AI%20technology%20news%20December%202026 429
+2026-12-26 17:09:58,900 [INFO] response: https://grokipedia.com/api/typeahead?query=AI+technology+news+December+2026&limit=1 200
+2026-12-26 17:10:03,901 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=AI+technology+news+December+2026) > operation timed out'))
+2026-12-26 17:10:03,941 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:10:03,984 [INFO] response: https://search.yahoo.com/search;_ylt=M7y_fdMnGP91Mx1NzOPwsyR0;_ylu=SDtHVCVqCgtK7PtDewe4_DWsJGOyUnqPEOQWUnIk1VdUHBk?p=AI+technology+news+December+2026&btf=d 200
+2026-12-26 17:10:03,987 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:10:04,539 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:10:04,539 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:10:04,644 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20terkini%20ekonomi%20Indonesia%20Desember%202026 200
+2026-12-26 17:10:04,755 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+terkini+ekonomi+Indonesia+Desember+2026&limit=1 200
+2026-12-26 17:10:04,795 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:10:04,891 [INFO] response: https://search.yahoo.com/search;_ylt=qpzctKMnRAu6ZWD9yA4r8Z3z;_ylu=yaULiYlDsihmOGL2HJniDVxIBiV7TNsNZMGUbGa13Rz8sec?p=berita+terkini+ekonomi+Indonesia+Desember+2026&btf=d 200
+2026-12-26 17:10:05,382 [WARNING] html - backends do not exist or are disabled. Available: brave, duckduckgo, grokipedia, mojeek, startpage, wikipedia, yahoo
+2026-12-26 17:10:05,382 [WARNING] backend is not set. Using 'auto'
+2026-12-26 17:10:05,392 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20Indonesia%20Desember%202026 429
+2026-12-26 17:10:05,587 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+Indonesia+Desember+2026&limit=1 200
+2026-12-26 17:10:05,631 [INFO] response: https://www.startpage.com/ 200
+2026-12-26 17:10:05,682 [INFO] response: https://www.startpage.com/sp/search 200
+2026-12-26 17:10:05,760 [INFO] response: https://search.yahoo.com/search;_ylt=XOZHE8UKr14N2zV2GXn_HT1Q;_ylu=Zc_rpZ8ljG08d7n6Z9XOpdPJv_SojlwkwvQnqueOCQZy3us?p=berita+viral+Indonesia+Desember+2026&btf=d 200
+2026-12-26 17:10:11,289 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+Desember+2026) > operation timed out'))
+2026-12-26 17:10:11,354 [INFO] response: https://html.duckduckgo.com/html/ 202
+2026-12-26 17:10:11,392 [INFO] response: https://search.brave.com/search?q=berita+viral+Indonesia+Desember+2026&source=web&tf=pd 429
+2026-12-26 17:10:11,395 [WARNING] Percobaan 1 gagal: error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+Desember+2026) > operation timed out
+2026-12-26 17:10:11,405 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=berita%20viral%20Indonesia%20Desember%202026 429
+2026-12-26 17:10:11,543 [INFO] response: https://grokipedia.com/api/typeahead?query=berita+viral+Indonesia+Desember+2026&limit=1 200
+2026-12-26 17:10:16,544 [INFO] Error in engine mojeek: TimeoutException(TimeoutError('error sending request for url (https://www.mojeek.com/search?q=berita+viral+Indonesia+Desember+2026) > operation timed out'))
+2026-12-26 17:10:16,636 [INFO] response: https://search.yahoo.com/search;_ylt=CbMr-iPMbfgKAhsAxZVbI_-K;_ylu=8ApAWIJ6-Ym6bevEkXDc7SbbFdObSOz3YtWA-E-ebhVsUIo?p=berita+viral+Indonesia+Desember+2026&btf=d 200
+2026-12-26 17:10:17,117 [INFO] response: https://search.brave.com/search?q=berita+viral+Indonesia+Desember+2026&source=web&tf=pd 200
+2026-12-26 17:10:17,168 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:10:23,959 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:10:23,960 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:10:24,083 [INFO] Mencoba provider Gemini dengan model gemini-3.1-flash-lite...
+2026-12-26 17:10:28,405 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 17:10:28,406 [INFO] ✅ Berhasil pakai: Gemini / gemini-3.1-flash-lite
+2026-12-26 17:10:28,408 [INFO] Validasi: 0x fetch_webpage sukses (minimum 3).
+2026-12-26 17:10:28,408 [INFO] URL yang berhasil di-fetch: {'https://www.tribunnews.com/bisnis/7929763/akhir-pekan-libur-natal-prabowo-berdiskusi-dengan-puluhan-ekonom-di-hambalang', 'https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html'}
+2026-12-26 17:10:28,408 [WARNING] Laporan tidak valid: Terlalu pendek (65 karakter, minimal 500)
+2026-12-26 17:10:28,408 [ERROR] ❌ Laporan hari ini gagal divalidasi (Terlalu pendek (65 karakter, minimal 500)). Tidak dikirim/disimpan untuk menjaga kualitas history.
+2026-12-26 17:10:28,408 [INFO] Mengirim laporan ke Telegram...
+2026-12-26 17:10:28,919 [INFO] ✅ Bagian 1/1 terkirim (Markdown)!
